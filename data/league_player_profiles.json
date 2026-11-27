@@ -11445,10 +11445,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
-        "fresh_rows_seen": 30,
+        "fresh_rows_seen": 25,
         "errors": []
       }
     },
@@ -18427,7 +18427,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 21,
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -49644,7 +49644,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -55092,10 +55092,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
-        "fresh_rows_seen": 10,
+        "fresh_rows_seen": 8,
         "errors": []
       }
     },
@@ -59489,7 +59489,7 @@
         "champions_observed": 40,
         "season_account_samples": 30,
         "accounts_loaded": 3,
-        "individual_ranked_games": 24,
+        "individual_ranked_games": 25,
         "individual_normal_games": 13
       },
       "champion_history": [
@@ -60175,6 +60175,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOKzvRN2n9K94dsxOBUFlck1aCZNGJACy24=",
+          "created_at": "2026-11-27T05:25:36+09:00",
+          "queue": "SOLORANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Orianna",
+          "position": "MID",
+          "game_length_seconds": 1944,
+          "kills": 19,
+          "deaths": 3,
+          "assists": 15,
+          "kda": 11.33,
+          "kp": 67.0,
+          "op_score": 10.0,
+          "lane_score": 46.0,
+          "cs_per_min": 6.6,
+          "gold_per_min": 483.3,
+          "dpm": 1493.0,
+          "damage_share": 30.5,
+          "vision_score": 38.0
+        },
         {
           "account": "ScubbaSte-EUWW",
           "id": "ta1XN8oiMOL-tRPXWfVPGdzGUPSVuANfx1h0XdHd0kg=",
@@ -61067,18 +61091,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 24,
-            "wins": 12,
-            "win_rate": 50.0,
-            "kda": 2.74,
-            "kp": 46.21,
-            "op_score": 4.91,
-            "lane_score": 47.33,
-            "cs_per_min": 6.32,
-            "gold_per_min": 404.78,
-            "dpm": 765.28,
-            "damage_share": 21.78,
-            "vision_score": 29.54
+            "games": 25,
+            "wins": 13,
+            "win_rate": 52.0,
+            "kda": 3.08,
+            "kp": 47.04,
+            "op_score": 5.12,
+            "lane_score": 47.28,
+            "cs_per_min": 6.34,
+            "gold_per_min": 407.92,
+            "dpm": 794.39,
+            "damage_share": 22.13,
+            "vision_score": 29.88
           },
           "NORMAL": {
             "games": 13,
@@ -61096,6 +61120,20 @@
           }
         },
         "positions": {
+          "MID": {
+            "games": 24,
+            "wins": 14,
+            "win_rate": 58.3,
+            "kda": 3.44,
+            "kp": 44.79,
+            "op_score": 5.34,
+            "lane_score": 47.38,
+            "cs_per_min": 6.76,
+            "gold_per_min": 421.18,
+            "dpm": 805.7,
+            "damage_share": 21.99,
+            "vision_score": 24.67
+          },
           "ADC": {
             "games": 12,
             "wins": 3,
@@ -61109,20 +61147,6 @@
             "dpm": 745.44,
             "damage_share": 24.89,
             "vision_score": 18.42
-          },
-          "MID": {
-            "games": 23,
-            "wins": 13,
-            "win_rate": 56.5,
-            "kda": 3.1,
-            "kp": 43.83,
-            "op_score": 5.14,
-            "lane_score": 47.43,
-            "cs_per_min": 6.77,
-            "gold_per_min": 418.48,
-            "dpm": 775.82,
-            "damage_share": 21.62,
-            "vision_score": 24.09
           },
           "SUPPORT": {
             "games": 2,
@@ -61205,6 +61229,27 @@
             "queues": {
               "RANKED": 3,
               "NORMAL": 1
+            }
+          },
+          {
+            "games": 3,
+            "wins": 2,
+            "win_rate": 66.7,
+            "kda": 5.29,
+            "kp": 68.0,
+            "op_score": 7.13,
+            "lane_score": 47.33,
+            "cs_per_min": 7.07,
+            "gold_per_min": 429.7,
+            "dpm": 1028.87,
+            "damage_share": 27.1,
+            "vision_score": 25.33,
+            "champion": "Orianna",
+            "positions": {
+              "MID": 3
+            },
+            "queues": {
+              "RANKED": 3
             }
           },
           {
@@ -61313,27 +61358,6 @@
             "queues": {
               "RANKED": 1,
               "NORMAL": 1
-            }
-          },
-          {
-            "games": 2,
-            "wins": 1,
-            "win_rate": 50.0,
-            "kda": 2.27,
-            "kp": 68.5,
-            "op_score": 5.7,
-            "lane_score": 48.0,
-            "cs_per_min": 7.3,
-            "gold_per_min": 402.9,
-            "dpm": 796.8,
-            "damage_share": 25.4,
-            "vision_score": 19.0,
-            "champion": "Orianna",
-            "positions": {
-              "MID": 2
-            },
-            "queues": {
-              "RANKED": 2
             }
           },
           {
@@ -61495,10 +61519,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 23,
+        "fresh_rows_seen": 21,
         "errors": []
       }
     },
@@ -65656,7 +65680,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -65718,7 +65742,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -65727,6 +65751,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-11-05T19:55:21.503485+00:00",
+  "recent_matches_refreshed_at": "2026-11-27T08:24:58.130221+00:00",
   "roster_updated_at": "2026-10-19"
 }
