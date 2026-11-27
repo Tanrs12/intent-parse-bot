@@ -11445,7 +11445,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
         "fresh_rows_seen": 25,
@@ -18427,7 +18427,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 21,
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -49644,7 +49644,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -55092,7 +55092,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
         "fresh_rows_seen": 8,
@@ -59489,7 +59489,7 @@
         "champions_observed": 40,
         "season_account_samples": 30,
         "accounts_loaded": 3,
-        "individual_ranked_games": 25,
+        "individual_ranked_games": 26,
         "individual_normal_games": 13
       },
       "champion_history": [
@@ -60175,6 +60175,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOK7CMxn9i7bAxyt8VlhJ1EsoeSgs9cWmgY=",
+          "created_at": "2026-11-27T06:21:22+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Jayce",
+          "position": "MID",
+          "game_length_seconds": 1853,
+          "kills": 15,
+          "deaths": 5,
+          "assists": 7,
+          "kda": 4.4,
+          "kp": 43.0,
+          "op_score": 7.3,
+          "lane_score": 76.0,
+          "cs_per_min": 6.5,
+          "gold_per_min": 504.3,
+          "dpm": 1173.0,
+          "damage_share": 27.0,
+          "vision_score": 32.0
+        },
         {
           "account": "LargeLarry-EUW",
           "id": "ta1XN8oiMOKzvRN2n9K94dsxOBUFlck1aCZNGJACy24=",
@@ -61091,18 +61115,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 25,
-            "wins": 13,
-            "win_rate": 52.0,
-            "kda": 3.08,
-            "kp": 47.04,
-            "op_score": 5.12,
-            "lane_score": 47.28,
+            "games": 26,
+            "wins": 14,
+            "win_rate": 53.8,
+            "kda": 3.13,
+            "kp": 46.88,
+            "op_score": 5.2,
+            "lane_score": 48.38,
             "cs_per_min": 6.34,
-            "gold_per_min": 407.92,
-            "dpm": 794.39,
-            "damage_share": 22.13,
-            "vision_score": 29.88
+            "gold_per_min": 411.63,
+            "dpm": 808.95,
+            "damage_share": 22.32,
+            "vision_score": 29.96
           },
           "NORMAL": {
             "games": 13,
@@ -61121,18 +61145,18 @@
         },
         "positions": {
           "MID": {
-            "games": 24,
-            "wins": 14,
-            "win_rate": 58.3,
-            "kda": 3.44,
-            "kp": 44.79,
-            "op_score": 5.34,
-            "lane_score": 47.38,
-            "cs_per_min": 6.76,
-            "gold_per_min": 421.18,
-            "dpm": 805.7,
-            "damage_share": 21.99,
-            "vision_score": 24.67
+            "games": 25,
+            "wins": 15,
+            "win_rate": 60.0,
+            "kda": 3.48,
+            "kp": 44.72,
+            "op_score": 5.42,
+            "lane_score": 48.52,
+            "cs_per_min": 6.75,
+            "gold_per_min": 424.5,
+            "dpm": 820.39,
+            "damage_share": 22.19,
+            "vision_score": 24.96
           },
           "ADC": {
             "games": 12,
@@ -61405,6 +61429,27 @@
           },
           {
             "games": 1,
+            "wins": 1,
+            "win_rate": 100.0,
+            "kda": 4.4,
+            "kp": 43.0,
+            "op_score": 7.3,
+            "lane_score": 76.0,
+            "cs_per_min": 6.5,
+            "gold_per_min": 504.3,
+            "dpm": 1173.0,
+            "damage_share": 27.0,
+            "vision_score": 32.0,
+            "champion": "Jayce",
+            "positions": {
+              "MID": 1
+            },
+            "queues": {
+              "RANKED": 1
+            }
+          },
+          {
+            "games": 1,
             "wins": 0,
             "win_rate": 0.0,
             "kda": 1.14,
@@ -61519,10 +61564,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 21,
+        "fresh_rows_seen": 22,
         "errors": []
       }
     },
@@ -65680,7 +65725,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -65742,7 +65787,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -65751,6 +65796,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-11-27T08:24:58.130221+00:00",
+  "recent_matches_refreshed_at": "2026-11-27T21:14:43.415272+00:00",
   "roster_updated_at": "2026-10-19"
 }
