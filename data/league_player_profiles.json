@@ -11445,7 +11445,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
         "fresh_rows_seen": 25,
@@ -18427,7 +18427,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 21,
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -49644,7 +49644,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -55092,7 +55092,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
         "fresh_rows_seen": 8,
@@ -59489,7 +59489,7 @@
         "champions_observed": 40,
         "season_account_samples": 30,
         "accounts_loaded": 3,
-        "individual_ranked_games": 26,
+        "individual_ranked_games": 27,
         "individual_normal_games": 13
       },
       "champion_history": [
@@ -60175,6 +60175,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOIqxo1dqdRTkvo9FSbu0Osggq6d_Uf3thE=",
+          "created_at": "2026-11-29T01:21:34+09:00",
+          "queue": "SOLORANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Ezreal",
+          "position": "MID",
+          "game_length_seconds": 1712,
+          "kills": 12,
+          "deaths": 3,
+          "assists": 5,
+          "kda": 5.67,
+          "kp": 50.0,
+          "op_score": 7.1,
+          "lane_score": 67.0,
+          "cs_per_min": 6.3,
+          "gold_per_min": 492.0,
+          "dpm": 1289.0,
+          "damage_share": 30.6,
+          "vision_score": 23.0
+        },
         {
           "account": "LargeLarry-EUW",
           "id": "ta1XN8oiMOK7CMxn9i7bAxyt8VlhJ1EsoeSgs9cWmgY=",
@@ -61115,18 +61139,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 26,
-            "wins": 14,
-            "win_rate": 53.8,
-            "kda": 3.13,
-            "kp": 46.88,
-            "op_score": 5.2,
-            "lane_score": 48.38,
+            "games": 27,
+            "wins": 15,
+            "win_rate": 55.6,
+            "kda": 3.23,
+            "kp": 47.0,
+            "op_score": 5.27,
+            "lane_score": 49.07,
             "cs_per_min": 6.34,
-            "gold_per_min": 411.63,
-            "dpm": 808.95,
-            "damage_share": 22.32,
-            "vision_score": 29.96
+            "gold_per_min": 414.6,
+            "dpm": 826.73,
+            "damage_share": 22.63,
+            "vision_score": 29.7
           },
           "NORMAL": {
             "games": 13,
@@ -61145,18 +61169,18 @@
         },
         "positions": {
           "MID": {
-            "games": 25,
-            "wins": 15,
-            "win_rate": 60.0,
-            "kda": 3.48,
-            "kp": 44.72,
-            "op_score": 5.42,
-            "lane_score": 48.52,
-            "cs_per_min": 6.75,
-            "gold_per_min": 424.5,
-            "dpm": 820.39,
-            "damage_share": 22.19,
-            "vision_score": 24.96
+            "games": 26,
+            "wins": 16,
+            "win_rate": 61.5,
+            "kda": 3.56,
+            "kp": 44.92,
+            "op_score": 5.48,
+            "lane_score": 49.23,
+            "cs_per_min": 6.73,
+            "gold_per_min": 427.1,
+            "dpm": 838.42,
+            "damage_share": 22.52,
+            "vision_score": 24.88
           },
           "ADC": {
             "games": 12,
@@ -61252,6 +61276,29 @@
             },
             "queues": {
               "RANKED": 3,
+              "NORMAL": 1
+            }
+          },
+          {
+            "games": 3,
+            "wins": 1,
+            "win_rate": 33.3,
+            "kda": 3.08,
+            "kp": 48.67,
+            "op_score": 5.87,
+            "lane_score": 60.0,
+            "cs_per_min": 6.73,
+            "gold_per_min": 452.57,
+            "dpm": 948.37,
+            "damage_share": 26.43,
+            "vision_score": 17.0,
+            "champion": "Ezreal",
+            "positions": {
+              "MID": 1,
+              "ADC": 2
+            },
+            "queues": {
+              "RANKED": 2,
               "NORMAL": 1
             }
           },
@@ -61360,28 +61407,6 @@
             },
             "queues": {
               "RANKED": 2
-            }
-          },
-          {
-            "games": 2,
-            "wins": 0,
-            "win_rate": 0.0,
-            "kda": 1.78,
-            "kp": 48.0,
-            "op_score": 5.25,
-            "lane_score": 56.5,
-            "cs_per_min": 6.95,
-            "gold_per_min": 432.85,
-            "dpm": 778.05,
-            "damage_share": 24.35,
-            "vision_score": 14.0,
-            "champion": "Ezreal",
-            "positions": {
-              "ADC": 2
-            },
-            "queues": {
-              "RANKED": 1,
-              "NORMAL": 1
             }
           },
           {
@@ -61564,10 +61589,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 22,
+        "fresh_rows_seen": 23,
         "errors": []
       }
     },
@@ -65725,7 +65750,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -65787,7 +65812,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -65796,6 +65821,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-11-27T21:14:43.415272+00:00",
+  "recent_matches_refreshed_at": "2026-11-28T19:58:25.759539+00:00",
   "roster_updated_at": "2026-10-19"
 }
