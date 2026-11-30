@@ -11445,7 +11445,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
         "fresh_rows_seen": 25,
@@ -18427,7 +18427,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 21,
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -49644,7 +49644,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -53195,7 +53195,7 @@
         "champions_observed": 26,
         "season_account_samples": 18,
         "accounts_loaded": 2,
-        "individual_ranked_games": 27,
+        "individual_ranked_games": 28,
         "individual_normal_games": 16
       },
       "champion_history": [
@@ -53643,6 +53643,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "SneakyFerret-74741",
+          "id": "ta1XN8oiMOLHwpSprgmbtpMKc6Jym59rEBnElHaM5ig=",
+          "created_at": "2026-11-30T03:33:04+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Yorick",
+          "position": "TOP",
+          "game_length_seconds": 923,
+          "kills": 1,
+          "deaths": 4,
+          "assists": 1,
+          "kda": 0.5,
+          "kp": 11.0,
+          "op_score": 2.5,
+          "lane_score": 31.0,
+          "cs_per_min": 5.0,
+          "gold_per_min": 297.5,
+          "dpm": 409.5,
+          "damage_share": 14.9,
+          "vision_score": 4.0
+        },
         {
           "account": "SneakyFerret-74741",
           "id": "ta1XN8oiMOJdnyUfxl6PS9ux9fDlP5BCjHwCRvFs-PU=",
@@ -54679,18 +54703,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 27,
-            "wins": 14,
-            "win_rate": 51.9,
-            "kda": 2.44,
-            "kp": 34.78,
-            "op_score": 4.43,
-            "lane_score": 43.74,
-            "cs_per_min": 5.72,
-            "gold_per_min": 383.98,
-            "dpm": 656.12,
-            "damage_share": 20.1,
-            "vision_score": 27.11
+            "games": 28,
+            "wins": 15,
+            "win_rate": 53.6,
+            "kda": 2.37,
+            "kp": 33.93,
+            "op_score": 4.36,
+            "lane_score": 43.29,
+            "cs_per_min": 5.7,
+            "gold_per_min": 380.89,
+            "dpm": 647.31,
+            "damage_share": 19.91,
+            "vision_score": 26.29
           },
           "NORMAL": {
             "games": 16,
@@ -54708,6 +54732,20 @@
           }
         },
         "positions": {
+          "TOP": {
+            "games": 25,
+            "wins": 13,
+            "win_rate": 52.0,
+            "kda": 2.77,
+            "kp": 34.12,
+            "op_score": 4.64,
+            "lane_score": 46.96,
+            "cs_per_min": 6.66,
+            "gold_per_min": 397.29,
+            "dpm": 722.47,
+            "damage_share": 22.5,
+            "vision_score": 17.32
+          },
           "SUPPORT": {
             "games": 8,
             "wins": 6,
@@ -54735,20 +54773,6 @@
             "dpm": 743.66,
             "damage_share": 18.11,
             "vision_score": 23.11
-          },
-          "TOP": {
-            "games": 24,
-            "wins": 12,
-            "win_rate": 50.0,
-            "kda": 2.87,
-            "kp": 35.08,
-            "op_score": 4.73,
-            "lane_score": 47.62,
-            "cs_per_min": 6.73,
-            "gold_per_min": 401.45,
-            "dpm": 735.51,
-            "damage_share": 22.82,
-            "vision_score": 17.88
           },
           "ADC": {
             "games": 2,
@@ -54924,6 +54948,27 @@
           },
           {
             "games": 1,
+            "wins": 1,
+            "win_rate": 100.0,
+            "kda": 0.5,
+            "kp": 11.0,
+            "op_score": 2.5,
+            "lane_score": 31.0,
+            "cs_per_min": 5.0,
+            "gold_per_min": 297.5,
+            "dpm": 409.5,
+            "damage_share": 14.9,
+            "vision_score": 4.0,
+            "champion": "Yorick",
+            "positions": {
+              "TOP": 1
+            },
+            "queues": {
+              "RANKED": 1
+            }
+          },
+          {
+            "games": 1,
             "wins": 0,
             "win_rate": 0.0,
             "kda": 0.29,
@@ -55092,10 +55137,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
-        "fresh_rows_seen": 8,
+        "fresh_rows_seen": 9,
         "errors": []
       }
     },
@@ -59489,7 +59534,7 @@
         "champions_observed": 40,
         "season_account_samples": 30,
         "accounts_loaded": 3,
-        "individual_ranked_games": 27,
+        "individual_ranked_games": 28,
         "individual_normal_games": 13
       },
       "champion_history": [
@@ -60175,6 +60220,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOLHwpSprgmbtpMKc6Jym59rEBnElHaM5ig=",
+          "created_at": "2026-11-30T03:33:04+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Twisted Fate",
+          "position": "MID",
+          "game_length_seconds": 923,
+          "kills": 5,
+          "deaths": 1,
+          "assists": 5,
+          "kda": 10.0,
+          "kp": 56.0,
+          "op_score": 8.1,
+          "lane_score": 62.0,
+          "cs_per_min": 8.0,
+          "gold_per_min": 518.9,
+          "dpm": 640.5,
+          "damage_share": 23.4,
+          "vision_score": 10.0
+        },
         {
           "account": "LargeLarry-EUW",
           "id": "ta1XN8oiMOIqxo1dqdRTkvo9FSbu0Osggq6d_Uf3thE=",
@@ -61139,18 +61208,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 27,
-            "wins": 15,
-            "win_rate": 55.6,
-            "kda": 3.23,
-            "kp": 47.0,
-            "op_score": 5.27,
-            "lane_score": 49.07,
-            "cs_per_min": 6.34,
-            "gold_per_min": 414.6,
-            "dpm": 826.73,
-            "damage_share": 22.63,
-            "vision_score": 29.7
+            "games": 28,
+            "wins": 16,
+            "win_rate": 57.1,
+            "kda": 3.47,
+            "kp": 47.32,
+            "op_score": 5.37,
+            "lane_score": 49.54,
+            "cs_per_min": 6.4,
+            "gold_per_min": 418.33,
+            "dpm": 820.08,
+            "damage_share": 22.65,
+            "vision_score": 29.0
           },
           "NORMAL": {
             "games": 13,
@@ -61169,18 +61238,18 @@
         },
         "positions": {
           "MID": {
-            "games": 26,
-            "wins": 16,
-            "win_rate": 61.5,
-            "kda": 3.56,
-            "kp": 44.92,
-            "op_score": 5.48,
-            "lane_score": 49.23,
-            "cs_per_min": 6.73,
-            "gold_per_min": 427.1,
-            "dpm": 838.42,
-            "damage_share": 22.52,
-            "vision_score": 24.88
+            "games": 27,
+            "wins": 17,
+            "win_rate": 63.0,
+            "kda": 3.8,
+            "kp": 45.33,
+            "op_score": 5.58,
+            "lane_score": 49.7,
+            "cs_per_min": 6.78,
+            "gold_per_min": 430.5,
+            "dpm": 831.09,
+            "damage_share": 22.55,
+            "vision_score": 24.33
           },
           "ADC": {
             "games": 12,
@@ -61456,6 +61525,27 @@
             "games": 1,
             "wins": 1,
             "win_rate": 100.0,
+            "kda": 10.0,
+            "kp": 56.0,
+            "op_score": 8.1,
+            "lane_score": 62.0,
+            "cs_per_min": 8.0,
+            "gold_per_min": 518.9,
+            "dpm": 640.5,
+            "damage_share": 23.4,
+            "vision_score": 10.0,
+            "champion": "Twisted Fate",
+            "positions": {
+              "MID": 1
+            },
+            "queues": {
+              "RANKED": 1
+            }
+          },
+          {
+            "games": 1,
+            "wins": 1,
+            "win_rate": 100.0,
             "kda": 4.4,
             "kp": 43.0,
             "op_score": 7.3,
@@ -61589,10 +61679,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 23,
+        "fresh_rows_seen": 24,
         "errors": []
       }
     },
@@ -65750,7 +65840,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -65812,7 +65902,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+        "refreshed_at": "2026-11-30T08:14:39.883098+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -65821,6 +65911,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-11-28T19:58:25.759539+00:00",
+  "recent_matches_refreshed_at": "2026-11-30T08:14:39.883098+00:00",
   "roster_updated_at": "2026-10-19"
 }
