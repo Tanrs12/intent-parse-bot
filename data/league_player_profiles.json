@@ -11445,7 +11445,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
         "fresh_rows_seen": 25,
@@ -18427,7 +18427,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 21,
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -49644,7 +49644,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -53195,7 +53195,7 @@
         "champions_observed": 26,
         "season_account_samples": 18,
         "accounts_loaded": 2,
-        "individual_ranked_games": 29,
+        "individual_ranked_games": 30,
         "individual_normal_games": 16
       },
       "champion_history": [
@@ -53643,6 +53643,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "SneakyFerret-74741",
+          "id": "ta1XN8oiMOLwdxEU8tkwkujaSaZYEL4CohGESVxYdq8=",
+          "created_at": "2026-11-30T04:18:20+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "LOSE",
+          "champion": "Warwick",
+          "position": "JUNGLE",
+          "game_length_seconds": 1517,
+          "kills": 0,
+          "deaths": 7,
+          "assists": 3,
+          "kda": 0.43,
+          "kp": 17.0,
+          "op_score": 2.5,
+          "lane_score": 40.0,
+          "cs_per_min": 6.5,
+          "gold_per_min": 314.8,
+          "dpm": 329.8,
+          "damage_share": 10.6,
+          "vision_score": 21.0
+        },
         {
           "account": "SneakyFerret-74741",
           "id": "ta1XN8oiMOKVxVEHQCFaj5GjpAi7uemZW71PmN70SWY=",
@@ -54727,18 +54751,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 29,
+            "games": 30,
             "wins": 15,
-            "win_rate": 51.7,
-            "kda": 2.29,
-            "kp": 32.76,
-            "op_score": 4.21,
-            "lane_score": 41.79,
-            "cs_per_min": 5.5,
-            "gold_per_min": 381.77,
-            "dpm": 624.99,
-            "damage_share": 19.22,
-            "vision_score": 25.38
+            "win_rate": 50.0,
+            "kda": 2.23,
+            "kp": 32.23,
+            "op_score": 4.15,
+            "lane_score": 41.73,
+            "cs_per_min": 5.53,
+            "gold_per_min": 379.54,
+            "dpm": 615.15,
+            "damage_share": 18.94,
+            "vision_score": 25.23
           },
           "NORMAL": {
             "games": 16,
@@ -54757,18 +54781,18 @@
         },
         "positions": {
           "JUNGLE": {
-            "games": 10,
+            "games": 11,
             "wins": 4,
-            "win_rate": 40.0,
-            "kda": 2.63,
-            "kp": 39.0,
-            "op_score": 4.04,
-            "lane_score": 35.0,
-            "cs_per_min": 5.23,
-            "gold_per_min": 450.56,
-            "dpm": 669.29,
-            "damage_share": 16.3,
-            "vision_score": 20.8
+            "win_rate": 36.4,
+            "kda": 2.43,
+            "kp": 37.0,
+            "op_score": 3.9,
+            "lane_score": 35.45,
+            "cs_per_min": 5.35,
+            "gold_per_min": 438.22,
+            "dpm": 638.43,
+            "damage_share": 15.78,
+            "vision_score": 20.82
           },
           "TOP": {
             "games": 25,
@@ -54841,6 +54865,29 @@
             "games": 8,
             "wins": 3,
             "win_rate": 37.5,
+            "kda": 2.34,
+            "kp": 35.0,
+            "op_score": 4.08,
+            "lane_score": 39.62,
+            "cs_per_min": 5.21,
+            "gold_per_min": 406.2,
+            "dpm": 544.95,
+            "damage_share": 15.7,
+            "vision_score": 19.5,
+            "champion": "Warwick",
+            "positions": {
+              "JUNGLE": 7,
+              "TOP": 1
+            },
+            "queues": {
+              "RANKED": 5,
+              "NORMAL": 3
+            }
+          },
+          {
+            "games": 8,
+            "wins": 3,
+            "win_rate": 37.5,
             "kda": 2.67,
             "kp": 37.62,
             "op_score": 5.16,
@@ -54859,29 +54906,6 @@
             "queues": {
               "RANKED": 6,
               "NORMAL": 2
-            }
-          },
-          {
-            "games": 7,
-            "wins": 3,
-            "win_rate": 42.9,
-            "kda": 2.61,
-            "kp": 37.57,
-            "op_score": 4.3,
-            "lane_score": 39.57,
-            "cs_per_min": 5.03,
-            "gold_per_min": 419.26,
-            "dpm": 575.69,
-            "damage_share": 16.43,
-            "vision_score": 19.29,
-            "champion": "Warwick",
-            "positions": {
-              "JUNGLE": 6,
-              "TOP": 1
-            },
-            "queues": {
-              "RANKED": 4,
-              "NORMAL": 3
             }
           },
           {
@@ -55161,10 +55185,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
-        "fresh_rows_seen": 10,
+        "fresh_rows_seen": 11,
         "errors": []
       }
     },
@@ -59558,7 +59582,7 @@
         "champions_observed": 40,
         "season_account_samples": 30,
         "accounts_loaded": 3,
-        "individual_ranked_games": 30,
+        "individual_ranked_games": 31,
         "individual_normal_games": 13
       },
       "champion_history": [
@@ -60267,6 +60291,30 @@
           "dpm": 1604.2,
           "damage_share": 29.9,
           "vision_score": 26.0
+        },
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOLwdxEU8tkwkujaSaZYEL4CohGESVxYdq8=",
+          "created_at": "2026-11-30T04:18:20+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "LOSE",
+          "champion": "Ezreal",
+          "position": "MID",
+          "game_length_seconds": 1517,
+          "kills": 5,
+          "deaths": 8,
+          "assists": 1,
+          "kda": 0.75,
+          "kp": 33.0,
+          "op_score": 3.7,
+          "lane_score": 51.0,
+          "cs_per_min": 6.2,
+          "gold_per_min": 352.2,
+          "dpm": 779.3,
+          "damage_share": 25.1,
+          "vision_score": 24.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -61280,18 +61328,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 30,
+            "games": 31,
             "wins": 16,
-            "win_rate": 53.3,
-            "kda": 3.49,
-            "kp": 46.0,
-            "op_score": 5.24,
-            "lane_score": 48.67,
-            "cs_per_min": 6.3,
-            "gold_per_min": 419.48,
-            "dpm": 828.02,
-            "damage_share": 23.15,
-            "vision_score": 27.93
+            "win_rate": 51.6,
+            "kda": 3.4,
+            "kp": 45.58,
+            "op_score": 5.19,
+            "lane_score": 48.74,
+            "cs_per_min": 6.29,
+            "gold_per_min": 417.31,
+            "dpm": 826.45,
+            "damage_share": 23.21,
+            "vision_score": 27.81
           },
           "NORMAL": {
             "games": 13,
@@ -61310,18 +61358,18 @@
         },
         "positions": {
           "MID": {
-            "games": 29,
+            "games": 30,
             "wins": 17,
-            "win_rate": 58.6,
-            "kda": 3.8,
-            "kp": 44.1,
-            "op_score": 5.43,
-            "lane_score": 48.79,
-            "cs_per_min": 6.64,
-            "gold_per_min": 430.85,
-            "dpm": 838.54,
-            "damage_share": 23.07,
-            "vision_score": 23.55
+            "win_rate": 56.7,
+            "kda": 3.7,
+            "kp": 43.73,
+            "op_score": 5.37,
+            "lane_score": 48.87,
+            "cs_per_min": 6.63,
+            "gold_per_min": 428.23,
+            "dpm": 836.57,
+            "damage_share": 23.14,
+            "vision_score": 23.57
           },
           "ADC": {
             "games": 12,
@@ -61353,6 +61401,29 @@
           }
         },
         "champions": [
+          {
+            "games": 5,
+            "wins": 1,
+            "win_rate": 20.0,
+            "kda": 2.0,
+            "kp": 35.8,
+            "op_score": 4.26,
+            "lane_score": 46.2,
+            "cs_per_min": 6.04,
+            "gold_per_min": 435.86,
+            "dpm": 779.72,
+            "damage_share": 26.94,
+            "vision_score": 15.0,
+            "champion": "Ezreal",
+            "positions": {
+              "MID": 3,
+              "ADC": 2
+            },
+            "queues": {
+              "RANKED": 4,
+              "NORMAL": 1
+            }
+          },
           {
             "games": 5,
             "wins": 1,
@@ -61395,29 +61466,6 @@
             },
             "queues": {
               "RANKED": 4,
-              "NORMAL": 1
-            }
-          },
-          {
-            "games": 4,
-            "wins": 1,
-            "win_rate": 25.0,
-            "kda": 2.31,
-            "kp": 36.5,
-            "op_score": 4.4,
-            "lane_score": 45.0,
-            "cs_per_min": 6.0,
-            "gold_per_min": 456.77,
-            "dpm": 779.82,
-            "damage_share": 27.4,
-            "vision_score": 12.75,
-            "champion": "Ezreal",
-            "positions": {
-              "MID": 2,
-              "ADC": 2
-            },
-            "queues": {
-              "RANKED": 3,
               "NORMAL": 1
             }
           },
@@ -61751,10 +61799,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 26,
+        "fresh_rows_seen": 27,
         "errors": []
       }
     },
@@ -65912,7 +65960,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -65974,7 +66022,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+        "refreshed_at": "2026-12-02T10:47:52.351849+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -65983,6 +66031,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-12-01T01:57:16.244781+00:00",
+  "recent_matches_refreshed_at": "2026-12-02T10:47:52.351849+00:00",
   "roster_updated_at": "2026-10-19"
 }
