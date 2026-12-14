@@ -11445,10 +11445,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
-        "fresh_rows_seen": 22,
+        "fresh_rows_seen": 21,
         "errors": []
       }
     },
@@ -18427,7 +18427,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 21,
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -49644,7 +49644,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -55209,10 +55209,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
-        "fresh_rows_seen": 8,
+        "fresh_rows_seen": 6,
         "errors": []
       }
     },
@@ -59606,7 +59606,7 @@
         "champions_observed": 40,
         "season_account_samples": 30,
         "accounts_loaded": 3,
-        "individual_ranked_games": 34,
+        "individual_ranked_games": 36,
         "individual_normal_games": 13
       },
       "champion_history": [
@@ -60292,6 +60292,54 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOKh1jy1i3LRB0Vggdl5qFm5-Af5FEgUzQQ=",
+          "created_at": "2026-12-13T06:41:38+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Renekton",
+          "position": "MID",
+          "game_length_seconds": 1724,
+          "kills": 4,
+          "deaths": 5,
+          "assists": 6,
+          "kda": 2.0,
+          "kp": 45.0,
+          "op_score": 5.2,
+          "lane_score": 46.0,
+          "cs_per_min": 7.4,
+          "gold_per_min": 402.5,
+          "dpm": 597.2,
+          "damage_share": 18.0,
+          "vision_score": 26.0
+        },
+        {
+          "account": "LargeLarry-EUW",
+          "id": "ta1XN8oiMOL_KaHpiFlutBns0cejnDHn0TsulGNLvL4=",
+          "created_at": "2026-12-13T06:01:35+09:00",
+          "queue": "FLEXRANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Ezreal",
+          "position": "MID",
+          "game_length_seconds": 1675,
+          "kills": 11,
+          "deaths": 4,
+          "assists": 2,
+          "kda": 3.25,
+          "kp": 31.0,
+          "op_score": 5.6,
+          "lane_score": 60.0,
+          "cs_per_min": 5.7,
+          "gold_per_min": 455.4,
+          "dpm": 1317.6,
+          "damage_share": 25.8,
+          "vision_score": 18.0
+        },
         {
           "account": "LargeLarry-EUW",
           "id": "ta1XN8oiMOJTINbld6qtLVWxHmKPcYbgqk0rUc9kaNk=",
@@ -61424,18 +61472,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 34,
-            "wins": 18,
-            "win_rate": 52.9,
-            "kda": 3.28,
-            "kp": 44.94,
-            "op_score": 5.16,
-            "lane_score": 47.82,
-            "cs_per_min": 6.2,
-            "gold_per_min": 413.8,
-            "dpm": 824.64,
-            "damage_share": 23.08,
-            "vision_score": 27.65
+            "games": 36,
+            "wins": 20,
+            "win_rate": 55.6,
+            "kda": 3.24,
+            "kp": 44.56,
+            "op_score": 5.18,
+            "lane_score": 48.11,
+            "cs_per_min": 6.22,
+            "gold_per_min": 414.64,
+            "dpm": 832.01,
+            "damage_share": 23.02,
+            "vision_score": 27.33
           },
           "NORMAL": {
             "games": 13,
@@ -61454,18 +61502,18 @@
         },
         "positions": {
           "MID": {
-            "games": 33,
-            "wins": 19,
-            "win_rate": 57.6,
-            "kda": 3.54,
-            "kp": 43.24,
+            "games": 35,
+            "wins": 21,
+            "win_rate": 60.0,
+            "kda": 3.49,
+            "kp": 42.94,
             "op_score": 5.33,
-            "lane_score": 47.91,
+            "lane_score": 48.2,
             "cs_per_min": 6.51,
-            "gold_per_min": 423.62,
-            "dpm": 833.78,
-            "damage_share": 23.01,
-            "vision_score": 23.79
+            "gold_per_min": 423.93,
+            "dpm": 840.84,
+            "damage_share": 22.95,
+            "vision_score": 23.69
           },
           "ADC": {
             "games": 12,
@@ -61498,25 +61546,25 @@
         },
         "champions": [
           {
-            "games": 7,
-            "wins": 2,
-            "win_rate": 28.6,
-            "kda": 1.95,
-            "kp": 35.43,
-            "op_score": 4.4,
-            "lane_score": 46.86,
-            "cs_per_min": 5.79,
-            "gold_per_min": 418.39,
-            "dpm": 786.01,
-            "damage_share": 25.19,
-            "vision_score": 18.57,
+            "games": 8,
+            "wins": 3,
+            "win_rate": 37.5,
+            "kda": 2.11,
+            "kp": 34.88,
+            "op_score": 4.55,
+            "lane_score": 48.5,
+            "cs_per_min": 5.78,
+            "gold_per_min": 423.01,
+            "dpm": 852.46,
+            "damage_share": 25.26,
+            "vision_score": 18.5,
             "champion": "Ezreal",
             "positions": {
-              "MID": 5,
+              "MID": 6,
               "ADC": 2
             },
             "queues": {
-              "RANKED": 6,
+              "RANKED": 7,
               "NORMAL": 1
             }
           },
@@ -61741,6 +61789,27 @@
             "games": 1,
             "wins": 1,
             "win_rate": 100.0,
+            "kda": 2.0,
+            "kp": 45.0,
+            "op_score": 5.2,
+            "lane_score": 46.0,
+            "cs_per_min": 7.4,
+            "gold_per_min": 402.5,
+            "dpm": 597.2,
+            "damage_share": 18.0,
+            "vision_score": 26.0,
+            "champion": "Renekton",
+            "positions": {
+              "MID": 1
+            },
+            "queues": {
+              "RANKED": 1
+            }
+          },
+          {
+            "games": 1,
+            "wins": 1,
+            "win_rate": 100.0,
             "kda": 2.2,
             "kp": 46.0,
             "op_score": 5.2,
@@ -61916,10 +61985,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 29,
+        "fresh_rows_seen": 31,
         "errors": []
       }
     },
@@ -66077,7 +66146,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -66139,7 +66208,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -66148,6 +66217,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-12-08T01:56:54.333735+00:00",
+  "recent_matches_refreshed_at": "2026-12-14T03:45:21.565301+00:00",
   "roster_updated_at": "2026-10-19"
 }
