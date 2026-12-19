@@ -11445,7 +11445,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
         "fresh_rows_seen": 21,
@@ -18427,10 +18427,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 21,
+        "fresh_rows_seen": 20,
         "errors": []
       }
     },
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -37300,7 +37300,7 @@
         "champions_observed": 84,
         "season_account_samples": 10,
         "accounts_loaded": 5,
-        "individual_ranked_games": 406,
+        "individual_ranked_games": 407,
         "individual_normal_games": 16
       },
       "champion_history": [
@@ -38734,6 +38734,30 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "BAN EVADER BARRY-RIVEN",
+          "id": "ta1XN8oiMOLygDmuVCXGkC0ekETVjnVCE_mrH3zvGvM=",
+          "created_at": "2026-12-19T21:43:04+09:00",
+          "queue": "SOLORANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "LOSE",
+          "champion": "Ezreal",
+          "position": "MID",
+          "game_length_seconds": 2180,
+          "kills": 7,
+          "deaths": 9,
+          "assists": 8,
+          "kda": 1.67,
+          "kp": 43.0,
+          "op_score": 4.5,
+          "lane_score": 49.0,
+          "cs_per_min": 6.8,
+          "gold_per_min": 382.8,
+          "dpm": 1377.6,
+          "damage_share": 31.5,
+          "vision_score": 17.0
+        },
         {
           "account": "RISE OF PETE-PING",
           "id": "ta1XN8oiMOIXg52o4HBorc6q44qzxxruv0lT9tUXWvA=",
@@ -48866,18 +48890,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 406,
+            "games": 407,
             "wins": 201,
-            "win_rate": 49.5,
+            "win_rate": 49.4,
             "kda": 2.74,
-            "kp": 38.89,
+            "kp": 38.9,
             "op_score": 4.94,
             "lane_score": 49.65,
             "cs_per_min": 6.44,
-            "gold_per_min": 423.13,
-            "dpm": 805.42,
-            "damage_share": 22.4,
-            "vision_score": 22.65
+            "gold_per_min": 423.04,
+            "dpm": 806.83,
+            "damage_share": 22.42,
+            "vision_score": 22.64
           },
           "NORMAL": {
             "games": 16,
@@ -48896,18 +48920,18 @@
         },
         "positions": {
           "MID": {
-            "games": 74,
+            "games": 75,
             "wins": 43,
-            "win_rate": 58.1,
-            "kda": 2.99,
+            "win_rate": 57.3,
+            "kda": 2.98,
             "kp": 43.55,
-            "op_score": 5.45,
-            "lane_score": 51.3,
+            "op_score": 5.44,
+            "lane_score": 51.27,
             "cs_per_min": 6.68,
-            "gold_per_min": 436.47,
-            "dpm": 966.1,
-            "damage_share": 26.24,
-            "vision_score": 21.81
+            "gold_per_min": 435.76,
+            "dpm": 971.58,
+            "damage_share": 26.31,
+            "vision_score": 21.75
           },
           "JUNGLE": {
             "games": 118,
@@ -49514,6 +49538,27 @@
             "games": 1,
             "wins": 0,
             "win_rate": 0.0,
+            "kda": 1.67,
+            "kp": 43.0,
+            "op_score": 4.5,
+            "lane_score": 49.0,
+            "cs_per_min": 6.8,
+            "gold_per_min": 382.8,
+            "dpm": 1377.6,
+            "damage_share": 31.5,
+            "vision_score": 17.0,
+            "champion": "Ezreal",
+            "positions": {
+              "MID": 1
+            },
+            "queues": {
+              "RANKED": 1
+            }
+          },
+          {
+            "games": 1,
+            "wins": 0,
+            "win_rate": 0.0,
             "kda": 1.81,
             "kp": 54.0,
             "op_score": 4.8,
@@ -49644,7 +49689,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -55209,7 +55254,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
         "fresh_rows_seen": 6,
@@ -61985,10 +62030,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 31,
+        "fresh_rows_seen": 28,
         "errors": []
       }
     },
@@ -66146,7 +66191,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -66208,7 +66253,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -66217,6 +66262,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-12-14T03:45:21.565301+00:00",
+  "recent_matches_refreshed_at": "2026-12-19T17:00:07.865757+00:00",
   "roster_updated_at": "2026-10-19"
 }
