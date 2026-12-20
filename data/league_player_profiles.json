@@ -11445,7 +11445,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
         "fresh_rows_seen": 21,
@@ -18427,10 +18427,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 20,
+        "fresh_rows_seen": 17,
         "errors": []
       }
     },
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -37300,7 +37300,7 @@
         "champions_observed": 84,
         "season_account_samples": 10,
         "accounts_loaded": 5,
-        "individual_ranked_games": 407,
+        "individual_ranked_games": 409,
         "individual_normal_games": 16
       },
       "champion_history": [
@@ -38734,6 +38734,54 @@
         }
       ],
       "recent_matches": [
+        {
+          "account": "BAN EVADER BARRY-RIVEN",
+          "id": "ta1XN8oiMOLUHORJvT6YuaV2Bxkq6Aw2t4pLHHFc4i8=",
+          "created_at": "2026-12-20T07:43:54+09:00",
+          "queue": "SOLORANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Qiyana",
+          "position": "MID",
+          "game_length_seconds": 1733,
+          "kills": 18,
+          "deaths": 6,
+          "assists": 3,
+          "kda": 3.5,
+          "kp": 51.0,
+          "op_score": 8.9,
+          "lane_score": 68.0,
+          "cs_per_min": 6.3,
+          "gold_per_min": 520.4,
+          "dpm": 1446.3,
+          "damage_share": 33.4,
+          "vision_score": 24.0
+        },
+        {
+          "account": "BAN EVADER BARRY-RIVEN",
+          "id": "ta1XN8oiMOKGtW3hnYdAlguamDFw9lirlzV8xYACG8Q=",
+          "created_at": "2026-12-20T07:11:01+09:00",
+          "queue": "SOLORANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Kai'Sa",
+          "position": "ADC",
+          "game_length_seconds": 976,
+          "kills": 4,
+          "deaths": 2,
+          "assists": 7,
+          "kda": 5.5,
+          "kp": 58.0,
+          "op_score": 10.0,
+          "lane_score": 71.0,
+          "cs_per_min": 7.8,
+          "gold_per_min": 490.1,
+          "dpm": 819.0,
+          "damage_share": 29.9,
+          "vision_score": 5.0
+        },
         {
           "account": "BAN EVADER BARRY-RIVEN",
           "id": "ta1XN8oiMOLygDmuVCXGkC0ekETVjnVCE_mrH3zvGvM=",
@@ -48890,18 +48938,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 407,
-            "wins": 201,
-            "win_rate": 49.4,
-            "kda": 2.74,
-            "kp": 38.9,
-            "op_score": 4.94,
-            "lane_score": 49.65,
+            "games": 409,
+            "wins": 203,
+            "win_rate": 49.6,
+            "kda": 2.75,
+            "kp": 38.97,
+            "op_score": 4.96,
+            "lane_score": 49.74,
             "cs_per_min": 6.44,
-            "gold_per_min": 423.04,
-            "dpm": 806.83,
-            "damage_share": 22.42,
-            "vision_score": 22.64
+            "gold_per_min": 423.44,
+            "dpm": 808.42,
+            "damage_share": 22.47,
+            "vision_score": 22.6
           },
           "NORMAL": {
             "games": 16,
@@ -48920,18 +48968,32 @@
         },
         "positions": {
           "MID": {
-            "games": 75,
-            "wins": 43,
-            "win_rate": 57.3,
+            "games": 76,
+            "wins": 44,
+            "win_rate": 57.9,
             "kda": 2.98,
-            "kp": 43.55,
-            "op_score": 5.44,
-            "lane_score": 51.27,
-            "cs_per_min": 6.68,
-            "gold_per_min": 435.76,
-            "dpm": 971.58,
-            "damage_share": 26.31,
-            "vision_score": 21.75
+            "kp": 43.64,
+            "op_score": 5.48,
+            "lane_score": 51.49,
+            "cs_per_min": 6.67,
+            "gold_per_min": 436.87,
+            "dpm": 977.83,
+            "damage_share": 26.41,
+            "vision_score": 21.78
+          },
+          "ADC": {
+            "games": 13,
+            "wins": 9,
+            "win_rate": 69.2,
+            "kda": 2.97,
+            "kp": 49.92,
+            "op_score": 6.49,
+            "lane_score": 54.85,
+            "cs_per_min": 7.43,
+            "gold_per_min": 485.75,
+            "dpm": 917.78,
+            "damage_share": 23.45,
+            "vision_score": 21.92
           },
           "JUNGLE": {
             "games": 118,
@@ -48960,20 +49022,6 @@
             "dpm": 812.33,
             "damage_share": 23.57,
             "vision_score": 20.36
-          },
-          "ADC": {
-            "games": 12,
-            "wins": 8,
-            "win_rate": 66.7,
-            "kda": 2.76,
-            "kp": 49.25,
-            "op_score": 6.2,
-            "lane_score": 53.5,
-            "cs_per_min": 7.4,
-            "gold_per_min": 485.39,
-            "dpm": 926.01,
-            "damage_share": 22.92,
-            "vision_score": 23.33
           },
           "SUPPORT": {
             "games": 2,
@@ -49299,6 +49347,29 @@
           },
           {
             "games": 5,
+            "wins": 2,
+            "win_rate": 40.0,
+            "kda": 2.91,
+            "kp": 39.2,
+            "op_score": 5.32,
+            "lane_score": 56.0,
+            "cs_per_min": 5.68,
+            "gold_per_min": 443.24,
+            "dpm": 580.86,
+            "damage_share": 19.38,
+            "vision_score": 11.8,
+            "champion": "Qiyana",
+            "positions": {
+              "MID": 1,
+              "JUNGLE": 4
+            },
+            "queues": {
+              "RANKED": 4,
+              "NORMAL": 1
+            }
+          },
+          {
+            "games": 5,
             "wins": 3,
             "win_rate": 60.0,
             "kda": 1.83,
@@ -49407,28 +49478,6 @@
             }
           },
           {
-            "games": 4,
-            "wins": 1,
-            "win_rate": 25.0,
-            "kda": 2.77,
-            "kp": 36.25,
-            "op_score": 4.42,
-            "lane_score": 53.0,
-            "cs_per_min": 5.52,
-            "gold_per_min": 423.95,
-            "dpm": 364.5,
-            "damage_share": 15.88,
-            "vision_score": 8.75,
-            "champion": "Qiyana",
-            "positions": {
-              "JUNGLE": 4
-            },
-            "queues": {
-              "RANKED": 3,
-              "NORMAL": 1
-            }
-          },
-          {
             "games": 3,
             "wins": 0,
             "win_rate": 0.0,
@@ -49532,6 +49581,27 @@
             },
             "queues": {
               "RANKED": 2
+            }
+          },
+          {
+            "games": 1,
+            "wins": 1,
+            "win_rate": 100.0,
+            "kda": 5.5,
+            "kp": 58.0,
+            "op_score": 10.0,
+            "lane_score": 71.0,
+            "cs_per_min": 7.8,
+            "gold_per_min": 490.1,
+            "dpm": 819.0,
+            "damage_share": 29.9,
+            "vision_score": 5.0,
+            "champion": "Kai'Sa",
+            "positions": {
+              "ADC": 1
+            },
+            "queues": {
+              "RANKED": 1
             }
           },
           {
@@ -49689,7 +49759,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 40,
@@ -55254,7 +55324,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
         "fresh_rows_seen": 6,
@@ -62030,7 +62100,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
         "fresh_rows_seen": 28,
@@ -66191,7 +66261,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -66253,7 +66323,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -66262,6 +66332,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-12-19T17:00:07.865757+00:00",
+  "recent_matches_refreshed_at": "2026-12-20T04:55:24.048886+00:00",
   "roster_updated_at": "2026-10-19"
 }
