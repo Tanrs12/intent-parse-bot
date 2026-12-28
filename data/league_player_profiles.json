@@ -8961,10 +8961,10 @@
           "op_score": 4.6,
           "lane_score": 41.0,
           "cs_per_min": 7.2,
-          "gold_per_min": 488.6,
-          "dpm": 622.9,
-          "damage_share": 26.5,
-          "vision_score": 21.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -8985,10 +8985,10 @@
           "op_score": 9.7,
           "lane_score": 46.0,
           "cs_per_min": 7.7,
-          "gold_per_min": 534.9,
-          "dpm": 1616.5,
-          "damage_share": 37.4,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9009,10 +9009,10 @@
           "op_score": 6.7,
           "lane_score": 41.0,
           "cs_per_min": 5.8,
-          "gold_per_min": 409.0,
-          "dpm": 1417.6,
-          "damage_share": 30.0,
-          "vision_score": 30.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9033,10 +9033,10 @@
           "op_score": 5.2,
           "lane_score": 59.0,
           "cs_per_min": 5.9,
-          "gold_per_min": 419.0,
-          "dpm": 1031.9,
-          "damage_share": 26.9,
-          "vision_score": 20.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9057,10 +9057,10 @@
           "op_score": 5.3,
           "lane_score": 42.0,
           "cs_per_min": 6.9,
-          "gold_per_min": 433.3,
-          "dpm": 1024.1,
-          "damage_share": 31.9,
-          "vision_score": 28.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9081,10 +9081,10 @@
           "op_score": 4.9,
           "lane_score": 39.0,
           "cs_per_min": 6.9,
-          "gold_per_min": 396.1,
-          "dpm": 639.5,
-          "damage_share": 22.5,
-          "vision_score": 17.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9105,10 +9105,10 @@
           "op_score": 2.3,
           "lane_score": 34.0,
           "cs_per_min": 5.5,
-          "gold_per_min": 327.9,
-          "dpm": 305.5,
-          "damage_share": 20.2,
-          "vision_score": 11.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9129,10 +9129,10 @@
           "op_score": 2.8,
           "lane_score": 51.0,
           "cs_per_min": 7.5,
-          "gold_per_min": 395.2,
-          "dpm": 1003.6,
-          "damage_share": 32.2,
-          "vision_score": 13.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9153,10 +9153,10 @@
           "op_score": 1.2,
           "lane_score": 36.0,
           "cs_per_min": 5.8,
-          "gold_per_min": 325.5,
-          "dpm": 255.9,
-          "damage_share": 12.4,
-          "vision_score": 11.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9177,10 +9177,10 @@
           "op_score": 10.0,
           "lane_score": 71.0,
           "cs_per_min": 8.6,
-          "gold_per_min": 599.5,
-          "dpm": 1266.5,
-          "damage_share": 37.2,
-          "vision_score": 33.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9201,10 +9201,10 @@
           "op_score": 6.7,
           "lane_score": 60.0,
           "cs_per_min": 5.0,
-          "gold_per_min": 472.8,
-          "dpm": 1432.3,
-          "damage_share": 27.1,
-          "vision_score": 43.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9225,10 +9225,10 @@
           "op_score": 6.7,
           "lane_score": 70.0,
           "cs_per_min": 10.0,
-          "gold_per_min": 553.4,
-          "dpm": 1227.5,
-          "damage_share": 32.3,
-          "vision_score": 17.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "FakerChovyHilary-ALLY",
@@ -9249,10 +9249,10 @@
           "op_score": 6.4,
           "lane_score": 65.0,
           "cs_per_min": 9.7,
-          "gold_per_min": 592.7,
-          "dpm": 1548.1,
-          "damage_share": 30.2,
-          "vision_score": 43.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Atomic-wuE",
@@ -10490,10 +10490,10 @@
             "op_score": 6.67,
             "lane_score": 55.08,
             "cs_per_min": 7.17,
-            "gold_per_min": 513.92,
-            "dpm": 1165.05,
-            "damage_share": 31.02,
-            "vision_score": 27.52
+            "gold_per_min": 390.0,
+            "dpm": 886.05,
+            "damage_share": 23.38,
+            "vision_score": 21.0
           },
           "NORMAL": {
             "games": 16,
@@ -10520,10 +10520,10 @@
             "op_score": 7.7,
             "lane_score": 59.64,
             "cs_per_min": 6.93,
-            "gold_per_min": 536.68,
-            "dpm": 1040.7,
-            "damage_share": 27.57,
-            "vision_score": 28.36
+            "gold_per_min": 431.34,
+            "dpm": 844.1,
+            "damage_share": 21.56,
+            "vision_score": 22.8
           },
           "MID": {
             "games": 5,
@@ -10534,10 +10534,10 @@
             "op_score": 7.9,
             "lane_score": 60.2,
             "cs_per_min": 8.3,
-            "gold_per_min": 530.64,
-            "dpm": 1501.08,
-            "damage_share": 33.72,
-            "vision_score": 26.4
+            "gold_per_min": 112.64,
+            "dpm": 339.14,
+            "damage_share": 7.74,
+            "vision_score": 3.2
           },
           "TOP": {
             "games": 16,
@@ -10548,10 +10548,10 @@
             "op_score": 6.76,
             "lane_score": 56.81,
             "cs_per_min": 7.18,
-            "gold_per_min": 493.27,
-            "dpm": 1275.83,
-            "damage_share": 32.57,
-            "vision_score": 28.44
+            "gold_per_min": 441.44,
+            "dpm": 1171.86,
+            "damage_share": 29.17,
+            "vision_score": 25.62
           },
           "ADC": {
             "games": 12,
@@ -10562,10 +10562,10 @@
             "op_score": 5.38,
             "lane_score": 49.25,
             "cs_per_min": 7.73,
-            "gold_per_min": 544.0,
-            "dpm": 1113.42,
-            "damage_share": 34.4,
-            "vision_score": 14.83
+            "gold_per_min": 511.07,
+            "dpm": 1029.79,
+            "damage_share": 31.72,
+            "vision_score": 13.75
           },
           "SUPPORT": {
             "games": 6,
@@ -10592,10 +10592,10 @@
             "op_score": 7.26,
             "lane_score": 56.2,
             "cs_per_min": 6.76,
-            "gold_per_min": 503.4,
-            "dpm": 911.56,
-            "damage_share": 25.76,
-            "vision_score": 28.0,
+            "gold_per_min": 318.4,
+            "dpm": 607.08,
+            "damage_share": 15.84,
+            "vision_score": 19.2,
             "champion": "Vi",
             "positions": {
               "JUNGLE": 5
@@ -10634,10 +10634,10 @@
             "op_score": 6.72,
             "lane_score": 49.0,
             "cs_per_min": 7.12,
-            "gold_per_min": 484.0,
-            "dpm": 1092.22,
-            "damage_share": 29.85,
-            "vision_score": 22.25,
+            "gold_per_min": 169.28,
+            "dpm": 451.85,
+            "damage_share": 9.82,
+            "vision_score": 8.75,
             "champion": "Sylas",
             "positions": {
               "MID": 1,
@@ -10679,10 +10679,10 @@
             "op_score": 1.7,
             "lane_score": 22.67,
             "cs_per_min": 5.83,
-            "gold_per_min": 401.47,
-            "dpm": 551.7,
-            "damage_share": 24.8,
-            "vision_score": 8.67,
+            "gold_per_min": 269.73,
+            "dpm": 217.17,
+            "damage_share": 14.07,
+            "vision_score": 4.33,
             "champion": "Jinx",
             "positions": {
               "ADC": 3
@@ -10764,10 +10764,10 @@
             "op_score": 5.45,
             "lane_score": 50.5,
             "cs_per_min": 7.3,
-            "gold_per_min": 504.75,
-            "dpm": 673.75,
-            "damage_share": 23.35,
-            "vision_score": 25.5,
+            "gold_per_min": 260.45,
+            "dpm": 362.3,
+            "damage_share": 10.1,
+            "vision_score": 15.0,
             "champion": "Lee Sin",
             "positions": {
               "JUNGLE": 2
@@ -10786,10 +10786,10 @@
             "op_score": 6.0,
             "lane_score": 51.0,
             "cs_per_min": 5.95,
-            "gold_per_min": 453.05,
-            "dpm": 1228.2,
-            "damage_share": 29.5,
-            "vision_score": 35.5,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Gragas",
             "positions": {
               "TOP": 1,
@@ -10808,10 +10808,10 @@
             "op_score": 6.55,
             "lane_score": 67.5,
             "cs_per_min": 9.85,
-            "gold_per_min": 573.05,
-            "dpm": 1387.8,
-            "damage_share": 31.25,
-            "vision_score": 30.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Yasuo",
             "positions": {
               "MID": 2
@@ -10873,10 +10873,10 @@
             "op_score": 6.7,
             "lane_score": 41.0,
             "cs_per_min": 5.8,
-            "gold_per_min": 409.0,
-            "dpm": 1417.6,
-            "damage_share": 30.0,
-            "vision_score": 30.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Annie",
             "positions": {
               "MID": 1
@@ -10894,10 +10894,10 @@
             "op_score": 5.2,
             "lane_score": 59.0,
             "cs_per_min": 5.9,
-            "gold_per_min": 419.0,
-            "dpm": 1031.9,
-            "damage_share": 26.9,
-            "vision_score": 20.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Diana",
             "positions": {
               "JUNGLE": 1
@@ -11445,10 +11445,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 8,
         "accounts_total": 8,
-        "fresh_rows_seen": 21,
+        "fresh_rows_seen": 13,
         "errors": []
       }
     },
@@ -17226,10 +17226,10 @@
           "op_score": 3.7,
           "lane_score": 30.0,
           "cs_per_min": 7.3,
-          "gold_per_min": 415.4,
-          "dpm": 445.8,
-          "damage_share": 19.0,
-          "vision_score": 16.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17250,10 +17250,10 @@
           "op_score": 10.0,
           "lane_score": 48.0,
           "cs_per_min": 8.0,
-          "gold_per_min": 663.9,
-          "dpm": 1397.6,
-          "damage_share": 32.4,
-          "vision_score": 19.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17274,10 +17274,10 @@
           "op_score": 9.8,
           "lane_score": 58.0,
           "cs_per_min": 8.9,
-          "gold_per_min": 688.7,
-          "dpm": 1926.7,
-          "damage_share": 40.8,
-          "vision_score": 32.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17298,10 +17298,10 @@
           "op_score": 4.0,
           "lane_score": 59.0,
           "cs_per_min": 1.3,
-          "gold_per_min": 279.6,
-          "dpm": 452.5,
-          "damage_share": 11.8,
-          "vision_score": 99.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17322,10 +17322,10 @@
           "op_score": 5.5,
           "lane_score": 49.0,
           "cs_per_min": 1.2,
-          "gold_per_min": 344.6,
-          "dpm": 432.5,
-          "damage_share": 13.5,
-          "vision_score": 83.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17346,10 +17346,10 @@
           "op_score": 4.5,
           "lane_score": 42.0,
           "cs_per_min": 1.3,
-          "gold_per_min": 254.4,
-          "dpm": 343.4,
-          "damage_share": 12.1,
-          "vision_score": 47.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17370,10 +17370,10 @@
           "op_score": 2.9,
           "lane_score": 39.0,
           "cs_per_min": 7.9,
-          "gold_per_min": 380.4,
-          "dpm": 519.3,
-          "damage_share": 25.2,
-          "vision_score": 13.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17394,10 +17394,10 @@
           "op_score": 10.0,
           "lane_score": 66.0,
           "cs_per_min": 1.2,
-          "gold_per_min": 328.1,
-          "dpm": 427.0,
-          "damage_share": 12.6,
-          "vision_score": 74.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17418,10 +17418,10 @@
           "op_score": 7.3,
           "lane_score": 44.0,
           "cs_per_min": 6.8,
-          "gold_per_min": 668.1,
-          "dpm": 1846.8,
-          "damage_share": 34.9,
-          "vision_score": 50.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "JackJak-EUW",
@@ -17442,10 +17442,10 @@
           "op_score": 7.4,
           "lane_score": 58.0,
           "cs_per_min": 8.9,
-          "gold_per_min": 581.6,
-          "dpm": 1101.4,
-          "damage_share": 29.0,
-          "vision_score": 28.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "DylFan1-EUW",
@@ -17987,10 +17987,10 @@
             "op_score": 6.1,
             "lane_score": 48.81,
             "cs_per_min": 5.12,
-            "gold_per_min": 439.68,
-            "dpm": 756.83,
-            "damage_share": 20.28,
-            "vision_score": 41.69
+            "gold_per_min": 295.78,
+            "dpm": 478.93,
+            "damage_share": 13.06,
+            "vision_score": 27.28
           }
         },
         "positions": {
@@ -18003,10 +18003,10 @@
             "op_score": 6.65,
             "lane_score": 48.0,
             "cs_per_min": 7.97,
-            "gold_per_min": 551.4,
-            "dpm": 1127.53,
-            "damage_share": 27.73,
-            "vision_score": 24.67
+            "gold_per_min": 350.22,
+            "dpm": 679.65,
+            "damage_share": 17.32,
+            "vision_score": 15.0
           },
           "SUPPORT": {
             "games": 13,
@@ -18017,10 +18017,10 @@
             "op_score": 6.36,
             "lane_score": 50.23,
             "cs_per_min": 1.11,
-            "gold_per_min": 330.7,
-            "dpm": 356.44,
-            "damage_share": 11.78,
-            "vision_score": 66.62
+            "gold_per_min": 237.88,
+            "dpm": 229.1,
+            "damage_share": 7.93,
+            "vision_score": 43.31
           },
           "TOP": {
             "games": 4,
@@ -18031,10 +18031,10 @@
             "op_score": 3.2,
             "lane_score": 47.25,
             "cs_per_min": 7.5,
-            "gold_per_min": 374.88,
-            "dpm": 668.0,
-            "damage_share": 20.03,
-            "vision_score": 24.5
+            "gold_per_min": 279.78,
+            "dpm": 538.17,
+            "damage_share": 13.72,
+            "vision_score": 21.25
           }
         },
         "champions": [
@@ -18047,10 +18047,10 @@
             "op_score": 7.38,
             "lane_score": 51.0,
             "cs_per_min": 8.2,
-            "gold_per_min": 588.0,
-            "dpm": 1476.45,
-            "damage_share": 34.95,
-            "vision_score": 23.25,
+            "gold_per_min": 415.82,
+            "dpm": 994.77,
+            "damage_share": 24.75,
+            "vision_score": 15.25,
             "champion": "Kog'Maw",
             "positions": {
               "ADC": 4
@@ -18068,10 +18068,10 @@
             "op_score": 7.17,
             "lane_score": 57.5,
             "cs_per_min": 1.18,
-            "gold_per_min": 345.98,
-            "dpm": 467.27,
-            "damage_share": 13.3,
-            "vision_score": 80.0,
+            "gold_per_min": 107.9,
+            "dpm": 139.28,
+            "damage_share": 3.83,
+            "vision_score": 16.0,
             "champion": "Seraphine",
             "positions": {
               "SUPPORT": 4
@@ -18089,10 +18089,10 @@
             "op_score": 6.6,
             "lane_score": 43.25,
             "cs_per_min": 7.45,
-            "gold_per_min": 536.68,
-            "dpm": 1023.37,
-            "damage_share": 23.33,
-            "vision_score": 28.5,
+            "gold_per_min": 369.65,
+            "dpm": 561.67,
+            "damage_share": 14.6,
+            "vision_score": 16.0,
             "champion": "Ashe",
             "positions": {
               "ADC": 4
@@ -18152,10 +18152,10 @@
             "op_score": 8.7,
             "lane_score": 53.0,
             "cs_per_min": 8.45,
-            "gold_per_min": 622.75,
-            "dpm": 1249.5,
-            "damage_share": 30.7,
-            "vision_score": 23.5,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Jinx",
             "positions": {
               "ADC": 2
@@ -18194,10 +18194,10 @@
             "op_score": 3.7,
             "lane_score": 30.0,
             "cs_per_min": 7.3,
-            "gold_per_min": 415.4,
-            "dpm": 445.8,
-            "damage_share": 19.0,
-            "vision_score": 16.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Kalista",
             "positions": {
               "ADC": 1
@@ -18215,10 +18215,10 @@
             "op_score": 4.5,
             "lane_score": 42.0,
             "cs_per_min": 1.3,
-            "gold_per_min": 254.4,
-            "dpm": 343.4,
-            "damage_share": 12.1,
-            "vision_score": 47.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Karma",
             "positions": {
               "SUPPORT": 1
@@ -18236,10 +18236,10 @@
             "op_score": 2.9,
             "lane_score": 39.0,
             "cs_per_min": 7.9,
-            "gold_per_min": 380.4,
-            "dpm": 519.3,
-            "damage_share": 25.2,
-            "vision_score": 13.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Urgot",
             "positions": {
               "TOP": 1
@@ -18427,10 +18427,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 17,
+        "fresh_rows_seen": 10,
         "errors": []
       }
     },
@@ -25893,10 +25893,10 @@
           "op_score": 0.7,
           "lane_score": 37.0,
           "cs_per_min": 7.4,
-          "gold_per_min": 312.7,
-          "dpm": 239.2,
-          "damage_share": 9.9,
-          "vision_score": 22.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -25917,10 +25917,10 @@
           "op_score": 4.4,
           "lane_score": 32.0,
           "cs_per_min": 5.7,
-          "gold_per_min": 331.9,
-          "dpm": 348.7,
-          "damage_share": 11.2,
-          "vision_score": 25.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -25941,10 +25941,10 @@
           "op_score": 4.7,
           "lane_score": 65.0,
           "cs_per_min": 6.9,
-          "gold_per_min": 404.1,
-          "dpm": 702.6,
-          "damage_share": 17.4,
-          "vision_score": 33.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -25965,10 +25965,10 @@
           "op_score": 2.6,
           "lane_score": 34.0,
           "cs_per_min": 6.4,
-          "gold_per_min": 291.4,
-          "dpm": 645.7,
-          "damage_share": 27.7,
-          "vision_score": 15.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -25989,10 +25989,10 @@
           "op_score": 3.1,
           "lane_score": 47.0,
           "cs_per_min": 4.1,
-          "gold_per_min": 252.8,
-          "dpm": 760.6,
-          "damage_share": 17.9,
-          "vision_score": 13.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26013,10 +26013,10 @@
           "op_score": 4.1,
           "lane_score": 37.0,
           "cs_per_min": 5.8,
-          "gold_per_min": 266.6,
-          "dpm": 417.1,
-          "damage_share": 17.8,
-          "vision_score": 16.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26037,10 +26037,10 @@
           "op_score": 3.8,
           "lane_score": 46.0,
           "cs_per_min": 7.2,
-          "gold_per_min": 336.8,
-          "dpm": 398.5,
-          "damage_share": 9.2,
-          "vision_score": 22.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26061,10 +26061,10 @@
           "op_score": 3.7,
           "lane_score": 32.0,
           "cs_per_min": 5.0,
-          "gold_per_min": 327.5,
-          "dpm": 409.3,
-          "damage_share": 8.7,
-          "vision_score": 20.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26085,10 +26085,10 @@
           "op_score": 2.4,
           "lane_score": 37.0,
           "cs_per_min": 5.2,
-          "gold_per_min": 294.2,
-          "dpm": 497.9,
-          "damage_share": 13.2,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26109,10 +26109,10 @@
           "op_score": 4.8,
           "lane_score": 61.0,
           "cs_per_min": 5.1,
-          "gold_per_min": 387.5,
-          "dpm": 531.7,
-          "damage_share": 13.9,
-          "vision_score": 12.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26133,10 +26133,10 @@
           "op_score": 4.5,
           "lane_score": 37.0,
           "cs_per_min": 5.0,
-          "gold_per_min": 388.5,
-          "dpm": 340.2,
-          "damage_share": 10.6,
-          "vision_score": 28.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26157,10 +26157,10 @@
           "op_score": 4.1,
           "lane_score": 45.0,
           "cs_per_min": 5.3,
-          "gold_per_min": 310.8,
-          "dpm": 278.5,
-          "damage_share": 9.8,
-          "vision_score": 18.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26181,10 +26181,10 @@
           "op_score": 2.5,
           "lane_score": 44.0,
           "cs_per_min": 5.5,
-          "gold_per_min": 298.1,
-          "dpm": 282.3,
-          "damage_share": 18.7,
-          "vision_score": 9.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26205,10 +26205,10 @@
           "op_score": 2.8,
           "lane_score": 47.0,
           "cs_per_min": 5.6,
-          "gold_per_min": 339.9,
-          "dpm": 406.0,
-          "damage_share": 13.0,
-          "vision_score": 19.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26229,10 +26229,10 @@
           "op_score": 4.3,
           "lane_score": 58.0,
           "cs_per_min": 6.8,
-          "gold_per_min": 439.9,
-          "dpm": 846.3,
-          "damage_share": 16.0,
-          "vision_score": 40.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26253,10 +26253,10 @@
           "op_score": 8.6,
           "lane_score": 43.0,
           "cs_per_min": 6.4,
-          "gold_per_min": 463.4,
-          "dpm": 642.6,
-          "damage_share": 16.9,
-          "vision_score": 16.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26277,10 +26277,10 @@
           "op_score": 4.7,
           "lane_score": 35.0,
           "cs_per_min": 5.5,
-          "gold_per_min": 411.2,
-          "dpm": 575.3,
-          "damage_share": 11.2,
-          "vision_score": 32.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26301,10 +26301,10 @@
           "op_score": 4.3,
           "lane_score": 39.0,
           "cs_per_min": 4.6,
-          "gold_per_min": 387.3,
-          "dpm": 470.6,
-          "damage_share": 13.5,
-          "vision_score": 20.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -26325,7 +26325,7 @@
           "op_score": 0.0,
           "lane_score": 0.0,
           "cs_per_min": 0.0,
-          "gold_per_min": 447.4,
+          "gold_per_min": 0.0,
           "dpm": 0.0,
           "damage_share": 0.0,
           "vision_score": 0.0
@@ -26349,10 +26349,10 @@
           "op_score": 5.2,
           "lane_score": 64.0,
           "cs_per_min": 5.7,
-          "gold_per_min": 380.4,
-          "dpm": 669.4,
-          "damage_share": 19.3,
-          "vision_score": 30.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "Adittive-EUW",
@@ -28670,10 +28670,10 @@
             "op_score": 4.52,
             "lane_score": 43.61,
             "cs_per_min": 5.71,
-            "gold_per_min": 387.35,
-            "dpm": 625.81,
-            "damage_share": 16.82,
-            "vision_score": 22.99
+            "gold_per_min": 323.05,
+            "dpm": 539.79,
+            "damage_share": 14.31,
+            "vision_score": 19.21
           },
           "NORMAL": {
             "games": 6,
@@ -28700,10 +28700,10 @@
             "op_score": 3.71,
             "lane_score": 43.47,
             "cs_per_min": 5.92,
-            "gold_per_min": 343.16,
-            "dpm": 531.17,
-            "damage_share": 15.82,
-            "vision_score": 20.76
+            "gold_per_min": 137.06,
+            "dpm": 223.31,
+            "damage_share": 6.08,
+            "vision_score": 8.24
           },
           "JUNGLE": {
             "games": 52,
@@ -28714,10 +28714,10 @@
             "op_score": 4.77,
             "lane_score": 44.33,
             "cs_per_min": 5.75,
-            "gold_per_min": 403.94,
-            "dpm": 603.85,
-            "damage_share": 15.23,
-            "vision_score": 22.19
+            "gold_per_min": 343.77,
+            "dpm": 538.8,
+            "damage_share": 13.42,
+            "vision_score": 19.06
           },
           "MID": {
             "games": 40,
@@ -28728,10 +28728,10 @@
             "op_score": 4.57,
             "lane_score": 44.27,
             "cs_per_min": 5.99,
-            "gold_per_min": 391.43,
-            "dpm": 716.62,
-            "damage_share": 19.94,
-            "vision_score": 19.55
+            "gold_per_min": 380.43,
+            "dpm": 695.46,
+            "damage_share": 19.54,
+            "vision_score": 18.55
           },
           "SUPPORT": {
             "games": 5,
@@ -28772,10 +28772,10 @@
             "op_score": 4.63,
             "lane_score": 45.83,
             "cs_per_min": 5.46,
-            "gold_per_min": 366.67,
-            "dpm": 448.41,
-            "damage_share": 11.85,
-            "vision_score": 22.08,
+            "gold_per_min": 242.42,
+            "dpm": 293.12,
+            "damage_share": 7.61,
+            "vision_score": 13.08,
             "champion": "Zac",
             "positions": {
               "JUNGLE": 12
@@ -28815,10 +28815,10 @@
             "op_score": 4.48,
             "lane_score": 39.67,
             "cs_per_min": 5.6,
-            "gold_per_min": 422.69,
-            "dpm": 589.96,
-            "damage_share": 16.46,
-            "vision_score": 14.44,
+            "gold_per_min": 390.31,
+            "dpm": 518.21,
+            "damage_share": 13.38,
+            "vision_score": 12.78,
             "champion": "Volibear",
             "positions": {
               "TOP": 2,
@@ -28837,10 +28837,10 @@
             "op_score": 4.71,
             "lane_score": 46.5,
             "cs_per_min": 7.66,
-            "gold_per_min": 414.29,
-            "dpm": 834.26,
-            "damage_share": 20.65,
-            "vision_score": 24.12,
+            "gold_per_min": 359.3,
+            "dpm": 728.47,
+            "damage_share": 18.65,
+            "vision_score": 19.12,
             "champion": "Malzahar",
             "positions": {
               "MID": 8
@@ -28858,10 +28858,10 @@
             "op_score": 4.03,
             "lane_score": 35.57,
             "cs_per_min": 5.04,
-            "gold_per_min": 404.31,
-            "dpm": 462.43,
-            "damage_share": 11.03,
-            "vision_score": 22.29,
+            "gold_per_min": 285.07,
+            "dpm": 395.2,
+            "damage_share": 9.1,
+            "vision_score": 19.43,
             "champion": "Cho'Gath",
             "positions": {
               "JUNGLE": 7
@@ -28901,10 +28901,10 @@
             "op_score": 4.03,
             "lane_score": 41.5,
             "cs_per_min": 5.93,
-            "gold_per_min": 311.05,
-            "dpm": 495.83,
-            "damage_share": 14.02,
-            "vision_score": 20.33,
+            "gold_per_min": 64.0,
+            "dpm": 92.03,
+            "damage_share": 2.47,
+            "vision_score": 3.33,
             "champion": "Malphite",
             "positions": {
               "TOP": 6
@@ -28922,10 +28922,10 @@
             "op_score": 5.55,
             "lane_score": 43.67,
             "cs_per_min": 6.08,
-            "gold_per_min": 391.42,
-            "dpm": 433.78,
-            "damage_share": 12.85,
-            "vision_score": 16.0,
+            "gold_per_min": 257.53,
+            "dpm": 259.02,
+            "damage_share": 7.87,
+            "vision_score": 10.17,
             "champion": "Amumu",
             "positions": {
               "JUNGLE": 6
@@ -28965,10 +28965,10 @@
             "op_score": 3.56,
             "lane_score": 46.0,
             "cs_per_min": 5.5,
-            "gold_per_min": 339.76,
-            "dpm": 501.1,
-            "damage_share": 14.08,
-            "vision_score": 17.8,
+            "gold_per_min": 196.76,
+            "dpm": 312.9,
+            "damage_share": 9.56,
+            "vision_score": 11.4,
             "champion": "Nasus",
             "positions": {
               "TOP": 4,
@@ -29093,10 +29093,10 @@
             "op_score": 2.7,
             "lane_score": 51.0,
             "cs_per_min": 7.15,
-            "gold_per_min": 358.4,
-            "dpm": 470.9,
-            "damage_share": 13.65,
-            "vision_score": 27.5,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Darius",
             "positions": {
               "TOP": 2
@@ -29159,10 +29159,10 @@
             "op_score": 2.5,
             "lane_score": 44.0,
             "cs_per_min": 5.5,
-            "gold_per_min": 298.1,
-            "dpm": 282.3,
-            "damage_share": 18.7,
-            "vision_score": 9.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Gragas",
             "positions": {
               "TOP": 1
@@ -29500,7 +29500,7 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
         "fresh_rows_seen": 20,
@@ -37300,7 +37300,7 @@
         "champions_observed": 84,
         "season_account_samples": 10,
         "accounts_loaded": 5,
-        "individual_ranked_games": 409,
+        "individual_ranked_games": 410,
         "individual_normal_games": 16
       },
       "champion_history": [
@@ -38736,6 +38736,30 @@
       "recent_matches": [
         {
           "account": "BAN EVADER BARRY-RIVEN",
+          "id": "ta1XN8oiMOJiGN812po2bDALVSZXuiyQM01wldrUeic=",
+          "created_at": "2026-12-29T06:54:11+09:00",
+          "queue": "SOLORANKED",
+          "queue_group": "RANKED",
+          "map": "SUMMONERS_RIFT",
+          "result": "WIN",
+          "champion": "Qiyana",
+          "position": "MID",
+          "game_length_seconds": 1912,
+          "kills": 9,
+          "deaths": 11,
+          "assists": 3,
+          "kda": 1.09,
+          "kp": 25.0,
+          "op_score": 3.5,
+          "lane_score": 49.0,
+          "cs_per_min": 4.9,
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
+        },
+        {
+          "account": "BAN EVADER BARRY-RIVEN",
           "id": "ta1XN8oiMOLUHORJvT6YuaV2Bxkq6Aw2t4pLHHFc4i8=",
           "created_at": "2026-12-20T07:43:54+09:00",
           "queue": "SOLORANKED",
@@ -38753,10 +38777,10 @@
           "op_score": 8.9,
           "lane_score": 68.0,
           "cs_per_min": 6.3,
-          "gold_per_min": 520.4,
-          "dpm": 1446.3,
-          "damage_share": 33.4,
-          "vision_score": 24.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -38777,10 +38801,10 @@
           "op_score": 10.0,
           "lane_score": 71.0,
           "cs_per_min": 7.8,
-          "gold_per_min": 490.1,
-          "dpm": 819.0,
-          "damage_share": 29.9,
-          "vision_score": 5.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -38801,10 +38825,10 @@
           "op_score": 4.5,
           "lane_score": 49.0,
           "cs_per_min": 6.8,
-          "gold_per_min": 382.8,
-          "dpm": 1377.6,
-          "damage_share": 31.5,
-          "vision_score": 17.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38825,10 +38849,10 @@
           "op_score": 5.1,
           "lane_score": 48.0,
           "cs_per_min": 6.0,
-          "gold_per_min": 316.6,
-          "dpm": 710.6,
-          "damage_share": 30.2,
-          "vision_score": 16.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38849,10 +38873,10 @@
           "op_score": 6.9,
           "lane_score": 63.0,
           "cs_per_min": 7.0,
-          "gold_per_min": 459.1,
-          "dpm": 542.7,
-          "damage_share": 12.6,
-          "vision_score": 27.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38873,10 +38897,10 @@
           "op_score": 6.3,
           "lane_score": 47.0,
           "cs_per_min": 6.2,
-          "gold_per_min": 451.4,
-          "dpm": 707.4,
-          "damage_share": 15.0,
-          "vision_score": 34.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -38897,10 +38921,10 @@
           "op_score": 5.2,
           "lane_score": 30.0,
           "cs_per_min": 6.1,
-          "gold_per_min": 493.6,
-          "dpm": 1040.1,
-          "damage_share": 20.5,
-          "vision_score": 20.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38921,10 +38945,10 @@
           "op_score": 3.9,
           "lane_score": 27.0,
           "cs_per_min": 6.7,
-          "gold_per_min": 412.8,
-          "dpm": 1056.0,
-          "damage_share": 27.5,
-          "vision_score": 23.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38945,10 +38969,10 @@
           "op_score": 2.7,
           "lane_score": 39.0,
           "cs_per_min": 7.0,
-          "gold_per_min": 376.2,
-          "dpm": 781.8,
-          "damage_share": 24.3,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38969,10 +38993,10 @@
           "op_score": 5.7,
           "lane_score": 45.0,
           "cs_per_min": 7.0,
-          "gold_per_min": 515.8,
-          "dpm": 1331.1,
-          "damage_share": 29.5,
-          "vision_score": 19.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -38993,10 +39017,10 @@
           "op_score": 7.7,
           "lane_score": 67.0,
           "cs_per_min": 5.8,
-          "gold_per_min": 432.4,
-          "dpm": 1076.6,
-          "damage_share": 23.1,
-          "vision_score": 17.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39017,10 +39041,10 @@
           "op_score": 4.7,
           "lane_score": 56.0,
           "cs_per_min": 9.0,
-          "gold_per_min": 399.0,
-          "dpm": 860.3,
-          "damage_share": 30.3,
-          "vision_score": 16.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39041,10 +39065,10 @@
           "op_score": 3.7,
           "lane_score": 48.0,
           "cs_per_min": 8.5,
-          "gold_per_min": 410.2,
-          "dpm": 353.7,
-          "damage_share": 23.4,
-          "vision_score": 8.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39065,10 +39089,10 @@
           "op_score": 1.7,
           "lane_score": 38.0,
           "cs_per_min": 5.9,
-          "gold_per_min": 320.4,
-          "dpm": 610.9,
-          "damage_share": 19.6,
-          "vision_score": 19.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39089,10 +39113,10 @@
           "op_score": 3.6,
           "lane_score": 38.0,
           "cs_per_min": 6.9,
-          "gold_per_min": 301.6,
-          "dpm": 629.0,
-          "damage_share": 30.5,
-          "vision_score": 5.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39113,10 +39137,10 @@
           "op_score": 6.2,
           "lane_score": 53.0,
           "cs_per_min": 7.4,
-          "gold_per_min": 403.3,
-          "dpm": 519.2,
-          "damage_share": 15.3,
-          "vision_score": 25.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39137,10 +39161,10 @@
           "op_score": 7.1,
           "lane_score": 70.0,
           "cs_per_min": 5.6,
-          "gold_per_min": 459.9,
-          "dpm": 1207.1,
-          "damage_share": 32.5,
-          "vision_score": 51.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39161,10 +39185,10 @@
           "op_score": 5.1,
           "lane_score": 64.0,
           "cs_per_min": 5.3,
-          "gold_per_min": 405.4,
-          "dpm": 1003.5,
-          "damage_share": 25.9,
-          "vision_score": 21.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39185,10 +39209,10 @@
           "op_score": 6.5,
           "lane_score": 71.0,
           "cs_per_min": 6.1,
-          "gold_per_min": 494.0,
-          "dpm": 1457.5,
-          "damage_share": 37.9,
-          "vision_score": 11.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39209,10 +39233,10 @@
           "op_score": 4.8,
           "lane_score": 39.0,
           "cs_per_min": 5.5,
-          "gold_per_min": 393.0,
-          "dpm": 1187.9,
-          "damage_share": 22.8,
-          "vision_score": 43.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39233,10 +39257,10 @@
           "op_score": 4.2,
           "lane_score": 41.0,
           "cs_per_min": 1.1,
-          "gold_per_min": 333.6,
-          "dpm": 426.4,
-          "damage_share": 8.1,
-          "vision_score": 116.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39257,10 +39281,10 @@
           "op_score": 4.3,
           "lane_score": 31.0,
           "cs_per_min": 4.8,
-          "gold_per_min": 316.4,
-          "dpm": 574.5,
-          "damage_share": 15.1,
-          "vision_score": 19.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -39281,10 +39305,10 @@
           "op_score": 4.8,
           "lane_score": 57.0,
           "cs_per_min": 6.9,
-          "gold_per_min": 456.3,
-          "dpm": 1236.8,
-          "damage_share": 24.2,
-          "vision_score": 32.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39305,10 +39329,10 @@
           "op_score": 0.4,
           "lane_score": 43.0,
           "cs_per_min": 3.7,
-          "gold_per_min": 258.7,
-          "dpm": 706.3,
-          "damage_share": 16.3,
-          "vision_score": 32.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39329,10 +39353,10 @@
           "op_score": 4.8,
           "lane_score": 40.0,
           "cs_per_min": 4.8,
-          "gold_per_min": 367.2,
-          "dpm": 941.8,
-          "damage_share": 29.3,
-          "vision_score": 31.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39353,10 +39377,10 @@
           "op_score": 4.2,
           "lane_score": 56.0,
           "cs_per_min": 7.4,
-          "gold_per_min": 372.6,
-          "dpm": 930.2,
-          "damage_share": 33.1,
-          "vision_score": 17.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "BAN EVADER BARRY-RIVEN",
@@ -39377,10 +39401,10 @@
           "op_score": 9.1,
           "lane_score": 66.0,
           "cs_per_min": 7.9,
-          "gold_per_min": 565.1,
-          "dpm": 1409.3,
-          "damage_share": 33.8,
-          "vision_score": 16.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "RISE OF PETE-PING",
@@ -48938,18 +48962,18 @@
       "recent_match_summary": {
         "queues": {
           "RANKED": {
-            "games": 409,
-            "wins": 203,
-            "win_rate": 49.6,
+            "games": 410,
+            "wins": 204,
+            "win_rate": 49.8,
             "kda": 2.75,
-            "kp": 38.97,
+            "kp": 38.94,
             "op_score": 4.96,
             "lane_score": 49.74,
             "cs_per_min": 6.44,
-            "gold_per_min": 423.44,
-            "dpm": 808.42,
-            "damage_share": 22.47,
-            "vision_score": 22.6
+            "gold_per_min": 395.31,
+            "dpm": 745.61,
+            "damage_share": 20.76,
+            "vision_score": 20.86
           },
           "NORMAL": {
             "games": 16,
@@ -48968,18 +48992,18 @@
         },
         "positions": {
           "MID": {
-            "games": 76,
-            "wins": 44,
-            "win_rate": 57.9,
-            "kda": 2.98,
-            "kp": 43.64,
-            "op_score": 5.48,
-            "lane_score": 51.49,
-            "cs_per_min": 6.67,
-            "gold_per_min": 436.87,
-            "dpm": 977.83,
-            "damage_share": 26.41,
-            "vision_score": 21.78
+            "games": 77,
+            "wins": 45,
+            "win_rate": 58.4,
+            "kda": 2.96,
+            "kp": 43.4,
+            "op_score": 5.46,
+            "lane_score": 51.45,
+            "cs_per_min": 6.65,
+            "gold_per_min": 341.07,
+            "dpm": 742.18,
+            "damage_share": 19.97,
+            "vision_score": 16.56
           },
           "ADC": {
             "games": 13,
@@ -48990,10 +49014,10 @@
             "op_score": 6.49,
             "lane_score": 54.85,
             "cs_per_min": 7.43,
-            "gold_per_min": 485.75,
-            "dpm": 917.78,
-            "damage_share": 23.45,
-            "vision_score": 21.92
+            "gold_per_min": 338.46,
+            "dpm": 611.29,
+            "damage_share": 15.52,
+            "vision_score": 15.92
           },
           "JUNGLE": {
             "games": 118,
@@ -49004,10 +49028,10 @@
             "op_score": 4.93,
             "lane_score": 46.28,
             "cs_per_min": 6.29,
-            "gold_per_min": 437.27,
-            "dpm": 677.43,
-            "damage_share": 17.63,
-            "vision_score": 25.31
+            "gold_per_min": 429.56,
+            "dpm": 666.84,
+            "damage_share": 17.4,
+            "vision_score": 24.79
           },
           "TOP": {
             "games": 216,
@@ -49018,10 +49042,10 @@
             "op_score": 4.67,
             "lane_score": 49.96,
             "cs_per_min": 6.41,
-            "gold_per_min": 411.56,
-            "dpm": 812.33,
-            "damage_share": 23.57,
-            "vision_score": 20.36
+            "gold_per_min": 406.89,
+            "dpm": 802.54,
+            "damage_share": 23.26,
+            "vision_score": 20.1
           },
           "SUPPORT": {
             "games": 2,
@@ -49032,10 +49056,10 @@
             "op_score": 3.4,
             "lane_score": 47.0,
             "cs_per_min": 1.25,
-            "gold_per_min": 321.5,
-            "dpm": 409.35,
-            "damage_share": 9.9,
-            "vision_score": 91.0
+            "gold_per_min": 154.7,
+            "dpm": 196.15,
+            "damage_share": 5.85,
+            "vision_score": 33.0
           }
         },
         "champions": [
@@ -49048,10 +49072,10 @@
             "op_score": 5.09,
             "lane_score": 51.6,
             "cs_per_min": 6.73,
-            "gold_per_min": 409.13,
-            "dpm": 892.81,
-            "damage_share": 25.72,
-            "vision_score": 22.37,
+            "gold_per_min": 404.84,
+            "dpm": 882.11,
+            "damage_share": 25.34,
+            "vision_score": 22.17,
             "champion": "Gnar",
             "positions": {
               "TOP": 87
@@ -49115,10 +49139,10 @@
             "op_score": 5.32,
             "lane_score": 45.26,
             "cs_per_min": 6.41,
-            "gold_per_min": 452.82,
-            "dpm": 704.79,
-            "damage_share": 17.19,
-            "vision_score": 27.19,
+            "gold_per_min": 419.1,
+            "dpm": 658.49,
+            "damage_share": 16.16,
+            "vision_score": 24.93,
             "champion": "Wukong",
             "positions": {
               "JUNGLE": 27
@@ -49137,10 +49161,10 @@
             "op_score": 5.37,
             "lane_score": 53.0,
             "cs_per_min": 7.97,
-            "gold_per_min": 469.31,
-            "dpm": 912.72,
-            "damage_share": 25.75,
-            "vision_score": 22.19,
+            "gold_per_min": 397.49,
+            "dpm": 763.64,
+            "damage_share": 21.48,
+            "vision_score": 19.54,
             "champion": "Yasuo",
             "positions": {
               "MID": 18,
@@ -49181,10 +49205,10 @@
             "op_score": 5.71,
             "lane_score": 55.05,
             "cs_per_min": 5.32,
-            "gold_per_min": 405.53,
-            "dpm": 994.27,
-            "damage_share": 25.59,
-            "vision_score": 24.53,
+            "gold_per_min": 283.61,
+            "dpm": 671.99,
+            "damage_share": 17.7,
+            "vision_score": 14.26,
             "champion": "Akali",
             "positions": {
               "MID": 18,
@@ -49225,10 +49249,10 @@
             "op_score": 5.92,
             "lane_score": 48.69,
             "cs_per_min": 7.69,
-            "gold_per_min": 468.69,
-            "dpm": 1054.79,
-            "damage_share": 28.31,
-            "vision_score": 20.75,
+            "gold_per_min": 417.96,
+            "dpm": 935.02,
+            "damage_share": 24.7,
+            "vision_score": 18.31,
             "champion": "Yone",
             "positions": {
               "MID": 15,
@@ -49326,6 +49350,29 @@
           },
           {
             "games": 6,
+            "wins": 3,
+            "win_rate": 50.0,
+            "kda": 2.61,
+            "kp": 36.83,
+            "op_score": 5.02,
+            "lane_score": 54.83,
+            "cs_per_min": 5.55,
+            "gold_per_min": 282.63,
+            "dpm": 243.0,
+            "damage_share": 10.58,
+            "vision_score": 5.83,
+            "champion": "Qiyana",
+            "positions": {
+              "MID": 2,
+              "JUNGLE": 4
+            },
+            "queues": {
+              "RANKED": 5,
+              "NORMAL": 1
+            }
+          },
+          {
+            "games": 6,
             "wins": 4,
             "win_rate": 66.7,
             "kda": 2.19,
@@ -49333,39 +49380,16 @@
             "op_score": 5.95,
             "lane_score": 59.0,
             "cs_per_min": 5.98,
-            "gold_per_min": 468.3,
-            "dpm": 1121.4,
-            "damage_share": 26.53,
-            "vision_score": 19.5,
+            "gold_per_min": 385.97,
+            "dpm": 878.48,
+            "damage_share": 20.22,
+            "vision_score": 17.67,
             "champion": "Zed",
             "positions": {
               "MID": 6
             },
             "queues": {
               "RANKED": 6
-            }
-          },
-          {
-            "games": 5,
-            "wins": 2,
-            "win_rate": 40.0,
-            "kda": 2.91,
-            "kp": 39.2,
-            "op_score": 5.32,
-            "lane_score": 56.0,
-            "cs_per_min": 5.68,
-            "gold_per_min": 443.24,
-            "dpm": 580.86,
-            "damage_share": 19.38,
-            "vision_score": 11.8,
-            "champion": "Qiyana",
-            "positions": {
-              "MID": 1,
-              "JUNGLE": 4
-            },
-            "queues": {
-              "RANKED": 4,
-              "NORMAL": 1
             }
           },
           {
@@ -49377,10 +49401,10 @@
             "op_score": 5.7,
             "lane_score": 50.2,
             "cs_per_min": 6.38,
-            "gold_per_min": 434.38,
-            "dpm": 942.52,
-            "damage_share": 25.5,
-            "vision_score": 25.8,
+            "gold_per_min": 371.06,
+            "dpm": 800.4,
+            "damage_share": 19.46,
+            "vision_score": 22.6,
             "champion": "Syndra",
             "positions": {
               "MID": 4,
@@ -49400,10 +49424,10 @@
             "op_score": 4.7,
             "lane_score": 48.6,
             "cs_per_min": 6.64,
-            "gold_per_min": 369.5,
-            "dpm": 811.68,
-            "damage_share": 25.62,
-            "vision_score": 20.6,
+            "gold_per_min": 309.18,
+            "dpm": 685.88,
+            "damage_share": 19.52,
+            "vision_score": 19.6,
             "champion": "Ahri",
             "positions": {
               "MID": 5
@@ -49421,10 +49445,10 @@
             "op_score": 2.85,
             "lane_score": 40.25,
             "cs_per_min": 5.62,
-            "gold_per_min": 365.95,
-            "dpm": 736.95,
-            "damage_share": 20.62,
-            "vision_score": 18.25,
+            "gold_per_min": 242.55,
+            "dpm": 476.93,
+            "damage_share": 15.5,
+            "vision_score": 13.25,
             "champion": "Akshan",
             "positions": {
               "MID": 3,
@@ -49443,10 +49467,10 @@
             "op_score": 6.9,
             "lane_score": 53.5,
             "cs_per_min": 7.12,
-            "gold_per_min": 483.83,
-            "dpm": 803.6,
-            "damage_share": 19.82,
-            "vision_score": 23.5,
+            "gold_per_min": 383.0,
+            "dpm": 673.8,
+            "damage_share": 16.0,
+            "vision_score": 17.25,
             "champion": "Ashe",
             "positions": {
               "ADC": 4
@@ -49508,10 +49532,10 @@
             "op_score": 3.0,
             "lane_score": 34.5,
             "cs_per_min": 5.35,
-            "gold_per_min": 318.4,
-            "dpm": 592.7,
-            "damage_share": 17.35,
-            "vision_score": 19.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Ornn",
             "positions": {
               "TOP": 2
@@ -49529,10 +49553,10 @@
             "op_score": 3.4,
             "lane_score": 47.0,
             "cs_per_min": 1.25,
-            "gold_per_min": 321.5,
-            "dpm": 409.35,
-            "damage_share": 9.9,
-            "vision_score": 91.0,
+            "gold_per_min": 154.7,
+            "dpm": 196.15,
+            "damage_share": 5.85,
+            "vision_score": 33.0,
             "champion": "Seraphine",
             "positions": {
               "SUPPORT": 2
@@ -49592,10 +49616,10 @@
             "op_score": 10.0,
             "lane_score": 71.0,
             "cs_per_min": 7.8,
-            "gold_per_min": 490.1,
-            "dpm": 819.0,
-            "damage_share": 29.9,
-            "vision_score": 5.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Kai'Sa",
             "positions": {
               "ADC": 1
@@ -49613,10 +49637,10 @@
             "op_score": 4.5,
             "lane_score": 49.0,
             "cs_per_min": 6.8,
-            "gold_per_min": 382.8,
-            "dpm": 1377.6,
-            "damage_share": 31.5,
-            "vision_score": 17.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Ezreal",
             "positions": {
               "MID": 1
@@ -49634,10 +49658,10 @@
             "op_score": 4.8,
             "lane_score": 57.0,
             "cs_per_min": 6.9,
-            "gold_per_min": 456.3,
-            "dpm": 1236.8,
-            "damage_share": 24.2,
-            "vision_score": 32.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Caitlyn",
             "positions": {
               "ADC": 1
@@ -49759,10 +49783,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
-        "fresh_rows_seen": 40,
+        "fresh_rows_seen": 28,
         "errors": []
       }
     },
@@ -53777,10 +53801,10 @@
           "op_score": 6.4,
           "lane_score": 62.0,
           "cs_per_min": 7.6,
-          "gold_per_min": 463.7,
-          "dpm": 1067.7,
-          "damage_share": 26.2,
-          "vision_score": 20.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "SneakyFerret-74741",
@@ -53801,10 +53825,10 @@
           "op_score": 2.5,
           "lane_score": 40.0,
           "cs_per_min": 6.5,
-          "gold_per_min": 314.8,
-          "dpm": 329.8,
-          "damage_share": 10.6,
-          "vision_score": 21.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "SneakyFerret-74741",
@@ -53825,7 +53849,7 @@
           "op_score": 0.0,
           "lane_score": 0.0,
           "cs_per_min": 0.0,
-          "gold_per_min": 406.3,
+          "gold_per_min": 0.0,
           "dpm": 0.0,
           "damage_share": 0.0,
           "vision_score": 0.0
@@ -53849,10 +53873,10 @@
           "op_score": 2.5,
           "lane_score": 31.0,
           "cs_per_min": 5.0,
-          "gold_per_min": 297.5,
-          "dpm": 409.5,
-          "damage_share": 14.9,
-          "vision_score": 4.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "SneakyFerret-74741",
@@ -54898,10 +54922,10 @@
             "op_score": 4.22,
             "lane_score": 42.39,
             "cs_per_min": 5.6,
-            "gold_per_min": 382.25,
-            "dpm": 629.75,
-            "damage_share": 19.17,
-            "vision_score": 25.06
+            "gold_per_min": 334.44,
+            "dpm": 571.46,
+            "damage_share": 17.5,
+            "vision_score": 23.61
           },
           "NORMAL": {
             "games": 16,
@@ -54928,10 +54952,10 @@
             "op_score": 4.71,
             "lane_score": 47.54,
             "cs_per_min": 6.7,
-            "gold_per_min": 399.84,
-            "dpm": 735.75,
-            "damage_share": 22.65,
-            "vision_score": 17.42
+            "gold_per_min": 370.57,
+            "dpm": 678.93,
+            "damage_share": 21.07,
+            "vision_score": 16.5
           },
           "JUNGLE": {
             "games": 11,
@@ -54942,10 +54966,10 @@
             "op_score": 3.9,
             "lane_score": 35.45,
             "cs_per_min": 5.35,
-            "gold_per_min": 438.22,
-            "dpm": 638.43,
-            "damage_share": 15.78,
-            "vision_score": 20.82
+            "gold_per_min": 372.66,
+            "dpm": 608.45,
+            "damage_share": 14.82,
+            "vision_score": 18.91
           },
           "SUPPORT": {
             "games": 8,
@@ -55009,10 +55033,10 @@
             "op_score": 4.33,
             "lane_score": 42.11,
             "cs_per_min": 5.48,
-            "gold_per_min": 412.59,
-            "dpm": 603.03,
-            "damage_share": 16.87,
-            "vision_score": 19.56,
+            "gold_per_min": 280.94,
+            "dpm": 447.76,
+            "damage_share": 12.78,
+            "vision_score": 15.0,
             "champion": "Warwick",
             "positions": {
               "TOP": 2,
@@ -55142,10 +55166,10 @@
             "op_score": 2.5,
             "lane_score": 31.0,
             "cs_per_min": 5.0,
-            "gold_per_min": 297.5,
-            "dpm": 409.5,
-            "damage_share": 14.9,
-            "vision_score": 4.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Yorick",
             "positions": {
               "TOP": 1
@@ -55324,10 +55348,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 2,
         "accounts_total": 2,
-        "fresh_rows_seen": 6,
+        "fresh_rows_seen": 4,
         "errors": []
       }
     },
@@ -60426,10 +60450,10 @@
           "op_score": 5.2,
           "lane_score": 46.0,
           "cs_per_min": 7.4,
-          "gold_per_min": 402.5,
-          "dpm": 597.2,
-          "damage_share": 18.0,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60450,10 +60474,10 @@
           "op_score": 5.6,
           "lane_score": 60.0,
           "cs_per_min": 5.7,
-          "gold_per_min": 455.4,
-          "dpm": 1317.6,
-          "damage_share": 25.8,
-          "vision_score": 18.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60474,10 +60498,10 @@
           "op_score": 5.2,
           "lane_score": 18.0,
           "cs_per_min": 5.5,
-          "gold_per_min": 383.2,
-          "dpm": 814.2,
-          "damage_share": 23.6,
-          "vision_score": 23.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60498,10 +60522,10 @@
           "op_score": 4.7,
           "lane_score": 50.0,
           "cs_per_min": 5.0,
-          "gold_per_min": 382.3,
-          "dpm": 892.2,
-          "damage_share": 24.1,
-          "vision_score": 23.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60522,10 +60546,10 @@
           "op_score": 4.8,
           "lane_score": 47.0,
           "cs_per_min": 5.3,
-          "gold_per_min": 367.1,
-          "dpm": 711.3,
-          "damage_share": 17.5,
-          "vision_score": 32.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60546,10 +60570,10 @@
           "op_score": 6.8,
           "lane_score": 73.0,
           "cs_per_min": 5.9,
-          "gold_per_min": 401.8,
-          "dpm": 1604.2,
-          "damage_share": 29.9,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60570,10 +60594,10 @@
           "op_score": 3.7,
           "lane_score": 51.0,
           "cs_per_min": 6.2,
-          "gold_per_min": 352.2,
-          "dpm": 779.3,
-          "damage_share": 25.1,
-          "vision_score": 24.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60594,9 +60618,9 @@
           "op_score": 0.0,
           "lane_score": 0.0,
           "cs_per_min": 3.8,
-          "gold_per_min": 469.4,
-          "dpm": 274.2,
-          "damage_share": 30.3,
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
           "vision_score": 0.0
         },
         {
@@ -60618,10 +60642,10 @@
           "op_score": 8.1,
           "lane_score": 62.0,
           "cs_per_min": 8.0,
-          "gold_per_min": 518.9,
-          "dpm": 640.5,
-          "damage_share": 23.4,
-          "vision_score": 10.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60642,10 +60666,10 @@
           "op_score": 7.1,
           "lane_score": 67.0,
           "cs_per_min": 6.3,
-          "gold_per_min": 492.0,
-          "dpm": 1289.0,
-          "damage_share": 30.6,
-          "vision_score": 23.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60666,10 +60690,10 @@
           "op_score": 7.3,
           "lane_score": 76.0,
           "cs_per_min": 6.5,
-          "gold_per_min": 504.3,
-          "dpm": 1173.0,
-          "damage_share": 27.0,
-          "vision_score": 32.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "LargeLarry-EUW",
@@ -60690,10 +60714,10 @@
           "op_score": 10.0,
           "lane_score": 46.0,
           "cs_per_min": 6.6,
-          "gold_per_min": 483.3,
-          "dpm": 1493.0,
-          "damage_share": 30.5,
-          "vision_score": 38.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60714,10 +60738,10 @@
           "op_score": 3.5,
           "lane_score": 65.0,
           "cs_per_min": 5.0,
-          "gold_per_min": 359.1,
-          "dpm": 763.7,
-          "damage_share": 19.9,
-          "vision_score": 22.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60738,10 +60762,10 @@
           "op_score": 3.3,
           "lane_score": 34.0,
           "cs_per_min": 6.7,
-          "gold_per_min": 393.4,
-          "dpm": 634.8,
-          "damage_share": 19.8,
-          "vision_score": 23.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60762,10 +60786,10 @@
           "op_score": 5.1,
           "lane_score": 44.0,
           "cs_per_min": 6.2,
-          "gold_per_min": 506.7,
-          "dpm": 867.5,
-          "damage_share": 19.2,
-          "vision_score": 28.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60786,10 +60810,10 @@
           "op_score": 5.0,
           "lane_score": 46.0,
           "cs_per_min": 7.2,
-          "gold_per_min": 426.3,
-          "dpm": 722.0,
-          "damage_share": 25.4,
-          "vision_score": 13.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60810,10 +60834,10 @@
           "op_score": 1.1,
           "lane_score": 25.0,
           "cs_per_min": 6.6,
-          "gold_per_min": 333.3,
-          "dpm": 348.3,
-          "damage_share": 23.0,
-          "vision_score": 7.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60834,10 +60858,10 @@
           "op_score": 3.6,
           "lane_score": 50.0,
           "cs_per_min": 8.0,
-          "gold_per_min": 472.1,
-          "dpm": 787.2,
-          "damage_share": 25.3,
-          "vision_score": 28.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60858,10 +60882,10 @@
           "op_score": 0.7,
           "lane_score": 17.0,
           "cs_per_min": 5.9,
-          "gold_per_min": 330.3,
-          "dpm": 360.1,
-          "damage_share": 17.5,
-          "vision_score": 13.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60882,10 +60906,10 @@
           "op_score": 7.2,
           "lane_score": 57.0,
           "cs_per_min": 8.2,
-          "gold_per_min": 423.9,
-          "dpm": 770.8,
-          "damage_share": 22.7,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -60906,10 +60930,10 @@
           "op_score": 5.9,
           "lane_score": 58.0,
           "cs_per_min": 1.9,
-          "gold_per_min": 353.5,
-          "dpm": 1272.6,
-          "damage_share": 24.9,
-          "vision_score": 128.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ScubbaSte-EUWW",
@@ -61595,10 +61619,10 @@
             "op_score": 5.18,
             "lane_score": 48.11,
             "cs_per_min": 6.22,
-            "gold_per_min": 414.64,
-            "dpm": 832.01,
-            "damage_share": 23.02,
-            "vision_score": 27.33
+            "gold_per_min": 169.89,
+            "dpm": 328.88,
+            "damage_share": 9.03,
+            "vision_score": 11.69
           },
           "NORMAL": {
             "games": 13,
@@ -61625,10 +61649,10 @@
             "op_score": 5.33,
             "lane_score": 48.2,
             "cs_per_min": 6.51,
-            "gold_per_min": 423.93,
-            "dpm": 840.84,
-            "damage_share": 22.95,
-            "vision_score": 23.69
+            "gold_per_min": 249.4,
+            "dpm": 465.31,
+            "damage_share": 12.84,
+            "vision_score": 14.29
           },
           "ADC": {
             "games": 12,
@@ -61639,10 +61663,10 @@
             "op_score": 4.83,
             "lane_score": 47.58,
             "cs_per_min": 6.67,
-            "gold_per_min": 416.4,
-            "dpm": 745.44,
-            "damage_share": 24.89,
-            "vision_score": 18.42
+            "gold_per_min": 220.64,
+            "dpm": 437.41,
+            "damage_share": 14.49,
+            "vision_score": 9.58
           },
           "SUPPORT": {
             "games": 2,
@@ -61653,10 +61677,10 @@
             "op_score": 4.85,
             "lane_score": 51.0,
             "cs_per_min": 1.7,
-            "gold_per_min": 348.05,
-            "dpm": 945.65,
-            "damage_share": 20.15,
-            "vision_score": 112.0
+            "gold_per_min": 171.3,
+            "dpm": 309.35,
+            "damage_share": 7.7,
+            "vision_score": 48.0
           }
         },
         "champions": [
@@ -61669,10 +61693,10 @@
             "op_score": 4.55,
             "lane_score": 48.5,
             "cs_per_min": 5.78,
-            "gold_per_min": 423.01,
-            "dpm": 852.46,
-            "damage_share": 25.26,
-            "vision_score": 18.5,
+            "gold_per_min": 54.92,
+            "dpm": 104.26,
+            "damage_share": 2.91,
+            "vision_score": 1.88,
             "champion": "Ezreal",
             "positions": {
               "MID": 6,
@@ -61692,10 +61716,10 @@
             "op_score": 3.7,
             "lane_score": 39.4,
             "cs_per_min": 6.76,
-            "gold_per_min": 423.68,
-            "dpm": 887.6,
-            "damage_share": 26.46,
-            "vision_score": 22.4,
+            "gold_per_min": 189.62,
+            "dpm": 572.42,
+            "damage_share": 14.52,
+            "vision_score": 12.8,
             "champion": "Caitlyn",
             "positions": {
               "ADC": 5
@@ -61714,10 +61738,10 @@
             "op_score": 5.64,
             "lane_score": 52.2,
             "cs_per_min": 4.92,
-            "gold_per_min": 373.02,
-            "dpm": 763.02,
-            "damage_share": 20.06,
-            "vision_score": 57.2,
+            "gold_per_min": 302.32,
+            "dpm": 508.5,
+            "damage_share": 15.08,
+            "vision_score": 31.6,
             "champion": "Lux",
             "positions": {
               "SUPPORT": 2,
@@ -61759,10 +61783,10 @@
             "op_score": 5.9,
             "lane_score": 58.67,
             "cs_per_min": 7.17,
-            "gold_per_min": 437.63,
-            "dpm": 1116.57,
-            "damage_share": 27.17,
-            "vision_score": 20.67,
+            "gold_per_min": 303.7,
+            "dpm": 581.83,
+            "damage_share": 17.2,
+            "vision_score": 12.0,
             "champion": "Xerath",
             "positions": {
               "MID": 3
@@ -61781,10 +61805,10 @@
             "op_score": 7.13,
             "lane_score": 47.33,
             "cs_per_min": 7.07,
-            "gold_per_min": 429.7,
-            "dpm": 1028.87,
-            "damage_share": 27.1,
-            "vision_score": 25.33,
+            "gold_per_min": 268.6,
+            "dpm": 531.2,
+            "damage_share": 16.93,
+            "vision_score": 12.67,
             "champion": "Orianna",
             "positions": {
               "MID": 3
@@ -61802,10 +61826,10 @@
             "op_score": 5.43,
             "lane_score": 53.33,
             "cs_per_min": 7.7,
-            "gold_per_min": 395.77,
-            "dpm": 602.5,
-            "damage_share": 19.63,
-            "vision_score": 21.33,
+            "gold_per_min": 254.47,
+            "dpm": 345.57,
+            "damage_share": 12.07,
+            "vision_score": 12.67,
             "champion": "Ahri",
             "positions": {
               "MID": 3
@@ -61867,10 +61891,10 @@
             "op_score": 3.4,
             "lane_score": 49.5,
             "cs_per_min": 5.85,
-            "gold_per_min": 376.25,
-            "dpm": 699.25,
-            "damage_share": 19.85,
-            "vision_score": 22.5,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Ashe",
             "positions": {
               "ADC": 2
@@ -61909,10 +61933,10 @@
             "op_score": 5.2,
             "lane_score": 46.0,
             "cs_per_min": 7.4,
-            "gold_per_min": 402.5,
-            "dpm": 597.2,
-            "damage_share": 18.0,
-            "vision_score": 26.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Renekton",
             "positions": {
               "MID": 1
@@ -61930,10 +61954,10 @@
             "op_score": 5.2,
             "lane_score": 18.0,
             "cs_per_min": 5.5,
-            "gold_per_min": 383.2,
-            "dpm": 814.2,
-            "damage_share": 23.6,
-            "vision_score": 23.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Sylas",
             "positions": {
               "MID": 1
@@ -61951,10 +61975,10 @@
             "op_score": 8.1,
             "lane_score": 62.0,
             "cs_per_min": 8.0,
-            "gold_per_min": 518.9,
-            "dpm": 640.5,
-            "damage_share": 23.4,
-            "vision_score": 10.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Twisted Fate",
             "positions": {
               "MID": 1
@@ -61972,10 +61996,10 @@
             "op_score": 7.3,
             "lane_score": 76.0,
             "cs_per_min": 6.5,
-            "gold_per_min": 504.3,
-            "dpm": 1173.0,
-            "damage_share": 27.0,
-            "vision_score": 32.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Jayce",
             "positions": {
               "MID": 1
@@ -61993,10 +62017,10 @@
             "op_score": 3.6,
             "lane_score": 50.0,
             "cs_per_min": 8.0,
-            "gold_per_min": 472.1,
-            "dpm": 787.2,
-            "damage_share": 25.3,
-            "vision_score": 28.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Syndra",
             "positions": {
               "MID": 1
@@ -62100,10 +62124,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 3,
         "accounts_total": 3,
-        "fresh_rows_seen": 28,
+        "fresh_rows_seen": 21,
         "errors": []
       }
     },
@@ -64274,10 +64298,10 @@
           "op_score": 2.4,
           "lane_score": 22.0,
           "cs_per_min": 0.8,
-          "gold_per_min": 224.1,
-          "dpm": 152.8,
-          "damage_share": 6.5,
-          "vision_score": 36.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64298,10 +64322,10 @@
           "op_score": 9.4,
           "lane_score": 49.0,
           "cs_per_min": 0.9,
-          "gold_per_min": 384.1,
-          "dpm": 364.8,
-          "damage_share": 8.4,
-          "vision_score": 73.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64322,10 +64346,10 @@
           "op_score": 7.4,
           "lane_score": 44.0,
           "cs_per_min": 0.7,
-          "gold_per_min": 326.2,
-          "dpm": 265.9,
-          "damage_share": 5.6,
-          "vision_score": 90.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64346,10 +64370,10 @@
           "op_score": 4.7,
           "lane_score": 39.0,
           "cs_per_min": 6.3,
-          "gold_per_min": 406.1,
-          "dpm": 516.6,
-          "damage_share": 21.4,
-          "vision_score": 22.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64370,10 +64394,10 @@
           "op_score": 2.2,
           "lane_score": 36.0,
           "cs_per_min": 5.1,
-          "gold_per_min": 351.1,
-          "dpm": 676.5,
-          "damage_share": 23.5,
-          "vision_score": 9.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64394,10 +64418,10 @@
           "op_score": 3.2,
           "lane_score": 41.0,
           "cs_per_min": 6.1,
-          "gold_per_min": 342.2,
-          "dpm": 621.2,
-          "damage_share": 17.7,
-          "vision_score": 34.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64418,10 +64442,10 @@
           "op_score": 0.4,
           "lane_score": 33.0,
           "cs_per_min": 0.9,
-          "gold_per_min": 234.2,
-          "dpm": 222.7,
-          "damage_share": 14.7,
-          "vision_score": 26.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64442,10 +64466,10 @@
           "op_score": 4.4,
           "lane_score": 52.0,
           "cs_per_min": 0.8,
-          "gold_per_min": 304.0,
-          "dpm": 308.6,
-          "damage_share": 9.9,
-          "vision_score": 35.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64466,10 +64490,10 @@
           "op_score": 1.7,
           "lane_score": 31.0,
           "cs_per_min": 1.2,
-          "gold_per_min": 253.2,
-          "dpm": 299.3,
-          "damage_share": 14.5,
-          "vision_score": 20.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64490,10 +64514,10 @@
           "op_score": 2.6,
           "lane_score": 30.0,
           "cs_per_min": 5.2,
-          "gold_per_min": 303.4,
-          "dpm": 417.8,
-          "damage_share": 12.3,
-          "vision_score": 23.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64514,10 +64538,10 @@
           "op_score": 3.2,
           "lane_score": 39.0,
           "cs_per_min": 5.1,
-          "gold_per_min": 373.8,
-          "dpm": 741.2,
-          "damage_share": 14.0,
-          "vision_score": 50.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64538,10 +64562,10 @@
           "op_score": 6.3,
           "lane_score": 55.0,
           "cs_per_min": 0.8,
-          "gold_per_min": 292.6,
-          "dpm": 249.5,
-          "damage_share": 6.6,
-          "vision_score": 76.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64562,10 +64586,10 @@
           "op_score": 2.6,
           "lane_score": 22.0,
           "cs_per_min": 4.0,
-          "gold_per_min": 274.1,
-          "dpm": 485.6,
-          "damage_share": 9.5,
-          "vision_score": 50.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64586,10 +64610,10 @@
           "op_score": 4.0,
           "lane_score": 46.0,
           "cs_per_min": 4.2,
-          "gold_per_min": 279.7,
-          "dpm": 458.9,
-          "damage_share": 12.1,
-          "vision_score": 30.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64610,10 +64634,10 @@
           "op_score": 3.0,
           "lane_score": 37.0,
           "cs_per_min": 3.9,
-          "gold_per_min": 282.6,
-          "dpm": 423.6,
-          "damage_share": 15.1,
-          "vision_score": 14.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -64634,10 +64658,10 @@
           "op_score": 4.6,
           "lane_score": 46.0,
           "cs_per_min": 4.4,
-          "gold_per_min": 329.0,
-          "dpm": 771.8,
-          "damage_share": 18.5,
-          "vision_score": 36.0
+          "gold_per_min": 0.0,
+          "dpm": 0.0,
+          "damage_share": 0.0,
+          "vision_score": 0.0
         },
         {
           "account": "ReformUKGaming-7710",
@@ -65827,10 +65851,10 @@
             "op_score": 4.28,
             "lane_score": 42.86,
             "cs_per_min": 3.47,
-            "gold_per_min": 322.98,
-            "dpm": 463.13,
-            "damage_share": 12.72,
-            "vision_score": 44.71
+            "gold_per_min": 204.88,
+            "dpm": 297.01,
+            "damage_share": 7.71,
+            "vision_score": 29.86
           },
           "NORMAL": {
             "games": 23,
@@ -65857,10 +65881,10 @@
             "op_score": 4.2,
             "lane_score": 46.8,
             "cs_per_min": 0.92,
-            "gold_per_min": 282.23,
-            "dpm": 255.82,
-            "damage_share": 7.96,
-            "vision_score": 61.04
+            "gold_per_min": 201.5,
+            "dpm": 181.27,
+            "damage_share": 5.31,
+            "vision_score": 46.8
           },
           "TOP": {
             "games": 32,
@@ -65871,10 +65895,10 @@
             "op_score": 3.12,
             "lane_score": 30.47,
             "cs_per_min": 5.61,
-            "gold_per_min": 484.44,
-            "dpm": 739.18,
-            "damage_share": 20.48,
-            "vision_score": 24.84
+            "gold_per_min": 410.07,
+            "dpm": 606.97,
+            "damage_share": 16.83,
+            "vision_score": 17.84
           },
           "MID": {
             "games": 4,
@@ -65885,10 +65909,10 @@
             "op_score": 3.83,
             "lane_score": 41.75,
             "cs_per_min": 4.53,
-            "gold_per_min": 302.72,
-            "dpm": 523.5,
-            "damage_share": 14.2,
-            "vision_score": 24.0
+            "gold_per_min": 162.15,
+            "dpm": 302.88,
+            "damage_share": 7.4,
+            "vision_score": 13.0
           },
           "JUNGLE": {
             "games": 4,
@@ -65915,10 +65939,10 @@
             "op_score": 3.94,
             "lane_score": 37.73,
             "cs_per_min": 5.8,
-            "gold_per_min": 436.65,
-            "dpm": 697.2,
-            "damage_share": 21.1,
-            "vision_score": 26.45,
+            "gold_per_min": 355.89,
+            "dpm": 562.05,
+            "damage_share": 17.06,
+            "vision_score": 20.18,
             "champion": "Urgot",
             "positions": {
               "TOP": 22
@@ -65937,10 +65961,10 @@
             "op_score": 4.02,
             "lane_score": 46.92,
             "cs_per_min": 0.81,
-            "gold_per_min": 275.01,
-            "dpm": 219.22,
-            "damage_share": 6.68,
-            "vision_score": 64.42,
+            "gold_per_min": 198.11,
+            "dpm": 150.55,
+            "damage_share": 4.83,
+            "vision_score": 47.67,
             "champion": "Lulu",
             "positions": {
               "SUPPORT": 12
@@ -65959,10 +65983,10 @@
             "op_score": 4.32,
             "lane_score": 48.33,
             "cs_per_min": 1.25,
-            "gold_per_min": 297.38,
-            "dpm": 356.95,
-            "damage_share": 12.38,
-            "vision_score": 39.83,
+            "gold_per_min": 216.15,
+            "dpm": 269.95,
+            "damage_share": 7.52,
+            "vision_score": 32.17,
             "champion": "Morgana",
             "positions": {
               "SUPPORT": 6
@@ -66025,10 +66049,10 @@
             "op_score": 3.77,
             "lane_score": 40.33,
             "cs_per_min": 4.63,
-            "gold_per_min": 310.4,
-            "dpm": 545.03,
-            "damage_share": 14.9,
-            "vision_score": 22.0,
+            "gold_per_min": 216.2,
+            "dpm": 403.83,
+            "damage_share": 9.87,
+            "vision_score": 17.33,
             "champion": "Ahri",
             "positions": {
               "MID": 3
@@ -66046,10 +66070,10 @@
             "op_score": 7.6,
             "lane_score": 53.5,
             "cs_per_min": 1.0,
-            "gold_per_min": 349.65,
-            "dpm": 288.5,
-            "damage_share": 6.8,
-            "vision_score": 66.0,
+            "gold_per_min": 157.6,
+            "dpm": 106.1,
+            "damage_share": 2.6,
+            "vision_score": 29.5,
             "champion": "Nautilus",
             "positions": {
               "SUPPORT": 2
@@ -66067,10 +66091,10 @@
             "op_score": 3.6,
             "lane_score": 34.0,
             "cs_per_min": 4.2,
-            "gold_per_min": 301.55,
-            "dpm": 628.7,
-            "damage_share": 14.0,
-            "vision_score": 43.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Malphite",
             "positions": {
               "TOP": 2
@@ -66109,10 +66133,10 @@
             "op_score": 2.4,
             "lane_score": 22.0,
             "cs_per_min": 0.8,
-            "gold_per_min": 224.1,
-            "dpm": 152.8,
-            "damage_share": 6.5,
-            "vision_score": 36.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Rell",
             "positions": {
               "SUPPORT": 1
@@ -66130,10 +66154,10 @@
             "op_score": 4.0,
             "lane_score": 46.0,
             "cs_per_min": 4.2,
-            "gold_per_min": 279.7,
-            "dpm": 458.9,
-            "damage_share": 12.1,
-            "vision_score": 30.0,
+            "gold_per_min": 0.0,
+            "dpm": 0.0,
+            "damage_share": 0.0,
+            "vision_score": 0.0,
             "champion": "Lux",
             "positions": {
               "MID": 1
@@ -66261,10 +66285,10 @@
         }
       ],
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 1,
         "accounts_total": 1,
-        "fresh_rows_seen": 20,
+        "fresh_rows_seen": 16,
         "errors": []
       }
     },
@@ -66323,7 +66347,7 @@
       ],
       "notes": "Returning formerly strong player per teammate report. Historical ability not yet objectively evaluated; recent form unknown. No roles/champion selections assumed.",
       "recent_refresh": {
-        "refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+        "refreshed_at": "2026-12-28T22:24:24.477003+00:00",
         "accounts_ok": 5,
         "accounts_total": 5,
         "fresh_rows_seen": 0,
@@ -66332,6 +66356,6 @@
       "collection_note": "All five linked accounts were reachable, but automated match-history import returned no rows. Historical rank/champion data may exist on public OP.GG pages; current form and historical peak are not yet established by this snapshot."
     }
   },
-  "recent_matches_refreshed_at": "2026-12-20T04:55:24.048886+00:00",
+  "recent_matches_refreshed_at": "2026-12-28T22:24:24.477003+00:00",
   "roster_updated_at": "2026-10-19"
 }
